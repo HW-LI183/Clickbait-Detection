@@ -1,0 +1,96 @@
+{
+  "agreement": {
+    "charged_wording": {
+      "agreement": 0.7375,
+      "cohen_kappa": 0.16666666666666674,
+      "reviewer_a_counts": {
+        "0": 56,
+        "1": 24
+      },
+      "reviewer_b_counts": {
+        "0": 77,
+        "1": 3
+      }
+    },
+    "extraction_noise": {
+      "agreement": 0.8,
+      "cohen_kappa": 0.5830618892508144,
+      "reviewer_a_counts": {
+        "0": 27,
+        "1": 53
+      },
+      "reviewer_b_counts": {
+        "0": 35,
+        "1": 45
+      }
+    },
+    "label_ambiguous": {
+      "agreement": 0.7125,
+      "cohen_kappa": 0.08548707753479123,
+      "reviewer_a_counts": {
+        "0": 58,
+        "1": 22
+      },
+      "reviewer_b_counts": {
+        "0": 73,
+        "1": 7
+      }
+    },
+    "other_issue": {
+      "agreement": 0.7375,
+      "cohen_kappa": 0.27958833619210977,
+      "reviewer_a_counts": {
+        "0": 54,
+        "1": 26
+      },
+      "reviewer_b_counts": {
+        "0": 71,
+        "1": 9
+      }
+    },
+    "possible_truncation": {
+      "agreement": 0.9375,
+      "cohen_kappa": 0.8500749625187406,
+      "reviewer_a_counts": {
+        "0": 59,
+        "1": 21
+      },
+      "reviewer_b_counts": {
+        "0": 54,
+        "1": 26
+      }
+    },
+    "proposed_label": {
+      "agreement": 0.725,
+      "cohen_kappa": 0.4685990338164251,
+      "reviewer_a_counts": {
+        "clickbait": 38,
+        "no-clickbait": 39,
+        "uncertain": 3
+      },
+      "reviewer_b_counts": {
+        "clickbait": 32,
+        "no-clickbait": 48
+      }
+    },
+    "vague_or_ironic_teaser": {
+      "agreement": 0.725,
+      "cohen_kappa": 0.42105263157894735,
+      "reviewer_a_counts": {
+        "0": 44,
+        "1": 36
+      },
+      "reviewer_b_counts": {
+        "0": 60,
+        "1": 20
+      }
+    }
+  },
+  "disagreement_cells": 130,
+  "human_independence": "asserted by the caller, not verifiable from CSV alone",
+  "reviewer_a_sha256": "0f8b45602120ce190fe61bff9a22a0d64be1be62c37e558aaff6c286cd0b56b8",
+  "reviewer_b_sha256": "4bf7b6f314cd4fc557e8925eae8f0e29a3f2cb5cfc12fccf6f9103e484e6c77d",
+  "sample_rows": 80,
+  "scope": "diagnostic sample only; null kappa means undefined for constant ratings",
+  "status": "two identified reviews summarized; disagreements not yet adjudicated"
+}

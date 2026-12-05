@@ -34,12 +34,32 @@ def relation_matrix(records, ids, vectorizer):
     return np.asarray(values)
 
 
-def run(output_path):
+def capped_bodies(records, ids, cap):
+    if not isinstance(cap, int) or cap <= 0:
+        raise ValueError("Body cap must be a positive integer")
+    values = [" ".join(records[key]["body_full"].split()[:cap]) for key in ids]
+    if cap == 1000 and any(value != records[key]["body_1000"] for key, value in zip(ids, values)):
+        raise ValueError("Body reconstruction differs from the primary text")
+    return values
+
+
+def scaled_relations(train, held):
+    scaler = StandardScaler().fit(train)
+    scale = 1 / np.sqrt(len(RELATIONS))
+    return scaler.transform(train) * scale, scaler.transform(held) * scale
+
+
+def verify_reference(actual, expected):
+    if not np.isfinite(actual) or abs(actual - expected) > 1e-10:
+        raise ValueError("The recorded reference validation score was not reproduced")
+
+
+def run(output_path, processed_dir=None, truth_path=None):
     if output_path.exists():
         raise FileExistsError(f"Result already exists: {output_path}. Choose a fresh --output path.")
     out = ROOT / "output"
     primary = json.loads((out / "primary_evaluation.json").read_text(encoding="utf-8"))
-    processed = ROOT / "data/processed"
+    processed = processed_dir if processed_dir is not None else ROOT / "data/processed"
     train, _, labels, _, hashes = load_training(processed)
     if hashes != primary["inputs_sha256"]:
         raise ValueError("Unexpected training corpus or split")
@@ -55,7 +75,7 @@ def run(output_path):
               "relation_block_scale": 1 / np.sqrt(len(RELATIONS)), "augmented": {},
               "annotation_subgroups": {}}
 
-    truth_path = ROOT / "data/truth.jsonl"
+    truth_path = truth_path if truth_path is not None else ROOT / "data/truth.jsonl"
     if sha256(truth_path) != INPUT_HASHES["truth.jsonl"]:
         raise ValueError("Annotator judgments differ from the frozen source")
     judgments = read_jsonl(truth_path)
@@ -65,9 +85,7 @@ def run(output_path):
     upper = np.array([sum(score >= 0.5 for score in v) for v in votes])
     close = np.minimum(upper, 5 - upper) == 2
     for cap in CAPS:
-        texts["body_1000"] = [" ".join(records[k]["body_full"].split()[:cap]) for k in ids]
-        if cap == 1000 and any(t != records[k]["body_1000"] for k, t in zip(ids, texts["body_1000"])):
-            raise ValueError("Body reconstruction differs from the primary text")
+        texts["body_1000"] = capped_bodies(records, ids, cap)
         vectors, _, _ = vectorize_fold(texts, np.arange(len(train)), np.arange(len(train), len(ids)),
                                       settings["limits"], tuple(settings["ngram"]))
         xt, xv = combine_blocks(vectors, FIELDS, settings["weights"])
@@ -76,9 +94,9 @@ def run(output_path):
             encoder = fit_relation_vectorizer(records, train, settings)
             tr_num = relation_matrix(records, train, encoder)
             va_num = relation_matrix(records, val, encoder)
-            scaler = StandardScaler().fit(tr_num)
-            tr_aug = hstack((xt, csr_matrix(scaler.transform(tr_num) * report["relation_block_scale"])), format="csr")
-            va_aug = hstack((xv, csr_matrix(scaler.transform(va_num) * report["relation_block_scale"])), format="csr")
+            tr_scaled, va_scaled = scaled_relations(tr_num, va_num)
+            tr_aug = hstack((xt, csr_matrix(tr_scaled)), format="csr")
+            va_aug = hstack((xv, csr_matrix(va_scaled)), format="csr")
         for name in MODELS:
             conf = primary["models"][f"C/{name}"]
             model = pilot_model(name).set_params(C=conf["C"]).fit(xt, labels == "clickbait")
@@ -87,8 +105,7 @@ def run(output_path):
             data = metrics(val_y, pred, scores)
             report["caps"][str(cap)][name] = data
             if cap == 1000:
-                if abs(data["macro_f1"] - conf["validation_macro_f1"]) > 1e-10:
-                    raise ValueError("The recorded reference validation score was not reproduced")
+                verify_reference(data["macro_f1"], conf["validation_macro_f1"])
                 for tag, mask in (("split_3_to_2", close), ("agreement_4_or_5", ~close)):
                     sub = report["annotation_subgroups"].setdefault(tag, {"n": int(mask.sum()), "clickbait": int(val_y[mask].sum())})
                     sub[name] = metrics(val_y[mask], pred[mask], scores[mask])
@@ -109,4 +126,7 @@ if __name__ == "__main__":
         default=ROOT / "data/reproductions/report_validation_sensitivities.json",
         help="Destination JSON for this run. Choose a path that does not exist.",
     )
-    run(parser.parse_args().output)
+    parser.add_argument("--processed-dir", type=Path, default=ROOT / "data/processed")
+    parser.add_argument("--truth-path", type=Path, default=ROOT / "data/truth.jsonl")
+    args = parser.parse_args()
+    run(args.output, args.processed_dir, args.truth_path)

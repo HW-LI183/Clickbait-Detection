@@ -1,0 +1,512 @@
+{
+  "agreement": {
+    "charged_wording": {
+      "agreement": 0.7375,
+      "cohen_kappa": 0.16666666666666674,
+      "reviewer_a_counts": {
+        "0": 56,
+        "1": 24
+      },
+      "reviewer_b_counts": {
+        "0": 77,
+        "1": 3
+      }
+    },
+    "extraction_noise": {
+      "agreement": 0.8,
+      "cohen_kappa": 0.5830618892508144,
+      "reviewer_a_counts": {
+        "0": 27,
+        "1": 53
+      },
+      "reviewer_b_counts": {
+        "0": 35,
+        "1": 45
+      }
+    },
+    "label_ambiguous": {
+      "agreement": 0.7125,
+      "cohen_kappa": 0.08548707753479123,
+      "reviewer_a_counts": {
+        "0": 58,
+        "1": 22
+      },
+      "reviewer_b_counts": {
+        "0": 73,
+        "1": 7
+      }
+    },
+    "other_issue": {
+      "agreement": 0.7375,
+      "cohen_kappa": 0.27958833619210977,
+      "reviewer_a_counts": {
+        "0": 54,
+        "1": 26
+      },
+      "reviewer_b_counts": {
+        "0": 71,
+        "1": 9
+      }
+    },
+    "possible_truncation": {
+      "agreement": 0.9375,
+      "cohen_kappa": 0.8500749625187406,
+      "reviewer_a_counts": {
+        "0": 59,
+        "1": 21
+      },
+      "reviewer_b_counts": {
+        "0": 54,
+        "1": 26
+      }
+    },
+    "proposed_label": {
+      "agreement": 0.725,
+      "cohen_kappa": 0.4685990338164251,
+      "reviewer_a_counts": {
+        "clickbait": 38,
+        "no-clickbait": 39,
+        "uncertain": 3
+      },
+      "reviewer_b_counts": {
+        "clickbait": 32,
+        "no-clickbait": 48
+      }
+    },
+    "vague_or_ironic_teaser": {
+      "agreement": 0.725,
+      "cohen_kappa": 0.42105263157894735,
+      "reviewer_a_counts": {
+        "0": 44,
+        "1": 36
+      },
+      "reviewer_b_counts": {
+        "0": 60,
+        "1": 20
+      }
+    }
+  },
+  "categories": {
+    "charged_wording": {
+      "both_negative": 56,
+      "both_positive": 3,
+      "disagreements": 21,
+      "n": 80,
+      "reviewer_a_positive": 24,
+      "reviewer_a_uncertain": 0,
+      "reviewer_b_positive": 3,
+      "reviewer_b_uncertain": 0
+    },
+    "extraction_noise": {
+      "both_negative": 23,
+      "both_positive": 41,
+      "disagreements": 16,
+      "n": 80,
+      "reviewer_a_positive": 53,
+      "reviewer_a_uncertain": 0,
+      "reviewer_b_positive": 45,
+      "reviewer_b_uncertain": 0
+    },
+    "label_ambiguous": {
+      "both_negative": 54,
+      "both_positive": 3,
+      "disagreements": 23,
+      "n": 80,
+      "reviewer_a_positive": 22,
+      "reviewer_a_uncertain": 0,
+      "reviewer_b_positive": 7,
+      "reviewer_b_uncertain": 0
+    },
+    "other_issue": {
+      "both_negative": 52,
+      "both_positive": 7,
+      "disagreements": 21,
+      "n": 80,
+      "reviewer_a_positive": 26,
+      "reviewer_a_uncertain": 0,
+      "reviewer_b_positive": 9,
+      "reviewer_b_uncertain": 0
+    },
+    "possible_truncation": {
+      "both_negative": 54,
+      "both_positive": 21,
+      "disagreements": 5,
+      "n": 80,
+      "reviewer_a_positive": 21,
+      "reviewer_a_uncertain": 0,
+      "reviewer_b_positive": 26,
+      "reviewer_b_uncertain": 0
+    },
+    "vague_or_ironic_teaser": {
+      "both_negative": 41,
+      "both_positive": 17,
+      "disagreements": 22,
+      "n": 80,
+      "reviewer_a_positive": 36,
+      "reviewer_a_uncertain": 0,
+      "reviewer_b_positive": 20,
+      "reviewer_b_uncertain": 0
+    }
+  },
+  "disagreement_cells": 130,
+  "labels": {
+    "joint_determinate": 58,
+    "joint_determinate_disagrees_original": 21,
+    "joint_determinate_matches_original": 37,
+    "n": 80,
+    "reviewer_a": {
+      "determinate": 77,
+      "matches_original": 44,
+      "uncertain": 3
+    },
+    "reviewer_b": {
+      "determinate": 80,
+      "matches_original": 51,
+      "uncertain": 0
+    },
+    "reviewer_label_disagreements": 22
+  },
+  "posts_with_disagreement": 59,
+  "provenance": {
+    "agreement_summary_sha256": "797df58917fbe93ece188485a2af591dc55d526dd20b0dfc4b1ff2943a902efa",
+    "protocol_sha256": "bd3c82107115d4313b03f6968a631da682274a723f5685c220006f6b89459849",
+    "reviewer_a_sha256": "0f8b45602120ce190fe61bff9a22a0d64be1be62c37e558aaff6c286cd0b56b8",
+    "reviewer_b_sha256": "4bf7b6f314cd4fc557e8925eae8f0e29a3f2cb5cfc12fccf6f9103e484e6c77d",
+    "sample_manifest_sha256": "a583b8ffd567c4450476e4b6c3a541afc4446d162ffef45ff2d37db65009cb65",
+    "script_sha256": "69b75f27ce39efaf6d8ec0fe6815ebd66f063c6c63b98f04bb95b7d0a5768060",
+    "source_text_matches_frozen_records": true
+  },
+  "sample_rows": 80,
+  "scope": "balanced diagnostic sample, not corpus prevalence or causal error attribution",
+  "status": "completed independent reviews; human adjudication pending",
+  "strata": {
+    "corrected": {
+      "categories": {
+        "charged_wording": {
+          "both_negative": 13,
+          "both_positive": 1,
+          "disagreements": 6,
+          "n": 20,
+          "reviewer_a_positive": 7,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 1,
+          "reviewer_b_uncertain": 0
+        },
+        "extraction_noise": {
+          "both_negative": 2,
+          "both_positive": 14,
+          "disagreements": 4,
+          "n": 20,
+          "reviewer_a_positive": 18,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 14,
+          "reviewer_b_uncertain": 0
+        },
+        "label_ambiguous": {
+          "both_negative": 15,
+          "both_positive": 2,
+          "disagreements": 3,
+          "n": 20,
+          "reviewer_a_positive": 5,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 2,
+          "reviewer_b_uncertain": 0
+        },
+        "other_issue": {
+          "both_negative": 14,
+          "both_positive": 2,
+          "disagreements": 4,
+          "n": 20,
+          "reviewer_a_positive": 6,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 2,
+          "reviewer_b_uncertain": 0
+        },
+        "possible_truncation": {
+          "both_negative": 16,
+          "both_positive": 2,
+          "disagreements": 2,
+          "n": 20,
+          "reviewer_a_positive": 2,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 4,
+          "reviewer_b_uncertain": 0
+        },
+        "vague_or_ironic_teaser": {
+          "both_negative": 3,
+          "both_positive": 12,
+          "disagreements": 5,
+          "n": 20,
+          "reviewer_a_positive": 16,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 13,
+          "reviewer_b_uncertain": 0
+        }
+      },
+      "labels": {
+        "joint_determinate": 15,
+        "joint_determinate_disagrees_original": 2,
+        "joint_determinate_matches_original": 13,
+        "n": 20,
+        "reviewer_a": {
+          "determinate": 20,
+          "matches_original": 15,
+          "uncertain": 0
+        },
+        "reviewer_b": {
+          "determinate": 20,
+          "matches_original": 16,
+          "uncertain": 0
+        },
+        "reviewer_label_disagreements": 5
+      },
+      "n": 20
+    },
+    "introduced": {
+      "categories": {
+        "charged_wording": {
+          "both_negative": 18,
+          "both_positive": 0,
+          "disagreements": 2,
+          "n": 20,
+          "reviewer_a_positive": 2,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 0,
+          "reviewer_b_uncertain": 0
+        },
+        "extraction_noise": {
+          "both_negative": 5,
+          "both_positive": 8,
+          "disagreements": 7,
+          "n": 20,
+          "reviewer_a_positive": 13,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 10,
+          "reviewer_b_uncertain": 0
+        },
+        "label_ambiguous": {
+          "both_negative": 13,
+          "both_positive": 0,
+          "disagreements": 7,
+          "n": 20,
+          "reviewer_a_positive": 5,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 2,
+          "reviewer_b_uncertain": 0
+        },
+        "other_issue": {
+          "both_negative": 14,
+          "both_positive": 2,
+          "disagreements": 4,
+          "n": 20,
+          "reviewer_a_positive": 5,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 3,
+          "reviewer_b_uncertain": 0
+        },
+        "possible_truncation": {
+          "both_negative": 14,
+          "both_positive": 5,
+          "disagreements": 1,
+          "n": 20,
+          "reviewer_a_positive": 5,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 6,
+          "reviewer_b_uncertain": 0
+        },
+        "vague_or_ironic_teaser": {
+          "both_negative": 17,
+          "both_positive": 0,
+          "disagreements": 3,
+          "n": 20,
+          "reviewer_a_positive": 3,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 0,
+          "reviewer_b_uncertain": 0
+        }
+      },
+      "labels": {
+        "joint_determinate": 15,
+        "joint_determinate_disagrees_original": 5,
+        "joint_determinate_matches_original": 10,
+        "n": 20,
+        "reviewer_a": {
+          "determinate": 19,
+          "matches_original": 11,
+          "uncertain": 1
+        },
+        "reviewer_b": {
+          "determinate": 20,
+          "matches_original": 14,
+          "uncertain": 0
+        },
+        "reviewer_label_disagreements": 5
+      },
+      "n": 20
+    },
+    "persistent_fn": {
+      "categories": {
+        "charged_wording": {
+          "both_negative": 13,
+          "both_positive": 0,
+          "disagreements": 7,
+          "n": 20,
+          "reviewer_a_positive": 7,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 0,
+          "reviewer_b_uncertain": 0
+        },
+        "extraction_noise": {
+          "both_negative": 9,
+          "both_positive": 8,
+          "disagreements": 3,
+          "n": 20,
+          "reviewer_a_positive": 9,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 10,
+          "reviewer_b_uncertain": 0
+        },
+        "label_ambiguous": {
+          "both_negative": 14,
+          "both_positive": 1,
+          "disagreements": 5,
+          "n": 20,
+          "reviewer_a_positive": 4,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 3,
+          "reviewer_b_uncertain": 0
+        },
+        "other_issue": {
+          "both_negative": 12,
+          "both_positive": 2,
+          "disagreements": 6,
+          "n": 20,
+          "reviewer_a_positive": 7,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 3,
+          "reviewer_b_uncertain": 0
+        },
+        "possible_truncation": {
+          "both_negative": 13,
+          "both_positive": 7,
+          "disagreements": 0,
+          "n": 20,
+          "reviewer_a_positive": 7,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 7,
+          "reviewer_b_uncertain": 0
+        },
+        "vague_or_ironic_teaser": {
+          "both_negative": 9,
+          "both_positive": 3,
+          "disagreements": 8,
+          "n": 20,
+          "reviewer_a_positive": 10,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 4,
+          "reviewer_b_uncertain": 0
+        }
+      },
+      "labels": {
+        "joint_determinate": 13,
+        "joint_determinate_disagrees_original": 7,
+        "joint_determinate_matches_original": 6,
+        "n": 20,
+        "reviewer_a": {
+          "determinate": 19,
+          "matches_original": 10,
+          "uncertain": 1
+        },
+        "reviewer_b": {
+          "determinate": 20,
+          "matches_original": 8,
+          "uncertain": 0
+        },
+        "reviewer_label_disagreements": 7
+      },
+      "n": 20
+    },
+    "persistent_fp": {
+      "categories": {
+        "charged_wording": {
+          "both_negative": 12,
+          "both_positive": 2,
+          "disagreements": 6,
+          "n": 20,
+          "reviewer_a_positive": 8,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 2,
+          "reviewer_b_uncertain": 0
+        },
+        "extraction_noise": {
+          "both_negative": 7,
+          "both_positive": 11,
+          "disagreements": 2,
+          "n": 20,
+          "reviewer_a_positive": 13,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 11,
+          "reviewer_b_uncertain": 0
+        },
+        "label_ambiguous": {
+          "both_negative": 12,
+          "both_positive": 0,
+          "disagreements": 8,
+          "n": 20,
+          "reviewer_a_positive": 8,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 0,
+          "reviewer_b_uncertain": 0
+        },
+        "other_issue": {
+          "both_negative": 12,
+          "both_positive": 1,
+          "disagreements": 7,
+          "n": 20,
+          "reviewer_a_positive": 8,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 1,
+          "reviewer_b_uncertain": 0
+        },
+        "possible_truncation": {
+          "both_negative": 11,
+          "both_positive": 7,
+          "disagreements": 2,
+          "n": 20,
+          "reviewer_a_positive": 7,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 9,
+          "reviewer_b_uncertain": 0
+        },
+        "vague_or_ironic_teaser": {
+          "both_negative": 12,
+          "both_positive": 2,
+          "disagreements": 6,
+          "n": 20,
+          "reviewer_a_positive": 7,
+          "reviewer_a_uncertain": 0,
+          "reviewer_b_positive": 3,
+          "reviewer_b_uncertain": 0
+        }
+      },
+      "labels": {
+        "joint_determinate": 15,
+        "joint_determinate_disagrees_original": 7,
+        "joint_determinate_matches_original": 8,
+        "n": 20,
+        "reviewer_a": {
+          "determinate": 19,
+          "matches_original": 8,
+          "uncertain": 1
+        },
+        "reviewer_b": {
+          "determinate": 20,
+          "matches_original": 13,
+          "uncertain": 0
+        },
+        "reviewer_label_disagreements": 5
+      },
+      "n": 20
+    }
+  }
+}

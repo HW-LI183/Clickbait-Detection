@@ -1,0 +1,250 @@
+{
+  "models": {
+    "C/linear_svm": {
+      "average_precision": 0.6975729816593608,
+      "changes_vs_C": {
+        "average_precision": 0.0,
+        "clickbait_f1": 0.0,
+        "clickbait_precision": 0.0,
+        "clickbait_recall": 0.0,
+        "macro_f1": 0.0
+      },
+      "clickbait_f1": 0.6514369933677229,
+      "clickbait_precision": 0.6717325227963525,
+      "clickbait_recall": 0.6323319027181689,
+      "confusion_matrix": [
+        [
+          1979,
+          216
+        ],
+        [
+          257,
+          442
+        ]
+      ],
+      "dimensions": 25000,
+      "macro_f1": 0.7723445404663033,
+      "selected": {
+        "C": 0.1,
+        "threshold": -0.25,
+        "training_cv_mean_macro_f1": 0.7475303133295222
+      }
+    },
+    "C/logistic_regression": {
+      "average_precision": 0.6946358605487629,
+      "changes_vs_C": {
+        "average_precision": 0.0,
+        "clickbait_f1": 0.0,
+        "clickbait_precision": 0.0,
+        "clickbait_recall": 0.0,
+        "macro_f1": 0.0
+      },
+      "clickbait_f1": 0.6414803392444102,
+      "clickbait_precision": 0.6956521739130435,
+      "clickbait_recall": 0.5951359084406295,
+      "confusion_matrix": [
+        [
+          2013,
+          182
+        ],
+        [
+          283,
+          416
+        ]
+      ],
+      "dimensions": 25000,
+      "macro_f1": 0.7689699625413768,
+      "selected": {
+        "C": 1.0,
+        "threshold": -0.5,
+        "training_cv_mean_macro_f1": 0.7427857528265108
+      }
+    },
+    "C_all_numeric/linear_svm": {
+      "average_precision": 0.7089150825559103,
+      "changes_vs_C": {
+        "average_precision": 0.011342100896549523,
+        "clickbait_f1": 0.02497219243603499,
+        "clickbait_precision": -0.01319593743049885,
+        "clickbait_recall": 0.06294706723891264,
+        "macro_f1": 0.012424060709535723
+      },
+      "clickbait_f1": 0.6764091858037579,
+      "clickbait_precision": 0.6585365853658537,
+      "clickbait_recall": 0.6952789699570815,
+      "confusion_matrix": [
+        [
+          1943,
+          252
+        ],
+        [
+          213,
+          486
+        ]
+      ],
+      "dimensions": 25015,
+      "macro_f1": 0.784768601175839,
+      "selected": {
+        "C": 0.1,
+        "threshold": -0.25,
+        "training_cv_mean_macro_f1": 0.76731497640359
+      }
+    },
+    "C_all_numeric/logistic_regression": {
+      "average_precision": 0.7053645655939041,
+      "changes_vs_C": {
+        "average_precision": 0.01072870504514123,
+        "clickbait_f1": 0.022753237397925563,
+        "clickbait_precision": -0.01755977450916868,
+        "clickbait_recall": 0.05579399141630903,
+        "macro_f1": 0.011087070234295338
+      },
+      "clickbait_f1": 0.6642335766423357,
+      "clickbait_precision": 0.6780923994038748,
+      "clickbait_recall": 0.6509298998569385,
+      "confusion_matrix": [
+        [
+          1979,
+          216
+        ],
+        [
+          244,
+          455
+        ]
+      ],
+      "dimensions": 25015,
+      "macro_f1": 0.7800570327756722,
+      "selected": {
+        "C": 1.0,
+        "threshold": -0.5,
+        "training_cv_mean_macro_f1": 0.7649511345941478
+      }
+    },
+    "C_writing/linear_svm": {
+      "average_precision": 0.714539993844854,
+      "changes_vs_C": {
+        "average_precision": 0.016967012185493235,
+        "clickbait_f1": 0.02368633291839406,
+        "clickbait_precision": -0.006454745018574792,
+        "clickbait_recall": 0.05293276108726752,
+        "macro_f1": 0.012459054468927255
+      },
+      "clickbait_f1": 0.6751233262861169,
+      "clickbait_precision": 0.6652777777777777,
+      "clickbait_recall": 0.6852646638054364,
+      "confusion_matrix": [
+        [
+          1954,
+          241
+        ],
+        [
+          220,
+          479
+        ]
+      ],
+      "dimensions": 25007,
+      "macro_f1": 0.7848035949352306,
+      "selected": {
+        "C": 0.1,
+        "threshold": -0.25,
+        "training_cv_mean_macro_f1": 0.766261469619077
+      }
+    },
+    "C_writing/logistic_regression": {
+      "average_precision": 0.71043935183911,
+      "changes_vs_C": {
+        "average_precision": 0.015803491290347083,
+        "clickbait_f1": 0.023724339118162963,
+        "clickbait_precision": -0.015532592448170512,
+        "clickbait_recall": 0.05579399141630903,
+        "macro_f1": 0.011822421888778578
+      },
+      "clickbait_f1": 0.6652046783625731,
+      "clickbait_precision": 0.680119581464873,
+      "clickbait_recall": 0.6509298998569385,
+      "confusion_matrix": [
+        [
+          1981,
+          214
+        ],
+        [
+          244,
+          455
+        ]
+      ],
+      "dimensions": 25007,
+      "macro_f1": 0.7807923844301554,
+      "selected": {
+        "C": 1.0,
+        "threshold": -0.5,
+        "training_cv_mean_macro_f1": 0.764225845196173
+      }
+    }
+  },
+  "primary_models_and_test_predictions_changed": false,
+  "provenance": {
+    "C_values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "executable": "D:\\clickbait detection\\data\\runtime\\python311\\python.exe",
+      "joblib": "1.6.0",
+      "numpy": "2.4.6",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "scipy": "1.17.1",
+      "sklearn": "1.9.1"
+    },
+    "inputs_sha256": {
+      "records.jsonl": "32565c7f5fbb19c8fe6b43e6aa93bb0087eb95f1cb02db5fada8bbf5b68ed8e8",
+      "split_manifest.jsonl": "bc2beac9643deaed65a9a775f6ab4734fc5136ad7162df7f549c4f7debe212cd"
+    },
+    "model_seed": 20261121,
+    "prior_nested_summary_sha256": "d9c86a91dc1f9c0d710476f8647854cd643fddc2e73ec99690b10f596ba376aa",
+    "protocol_sha256": "bd3c82107115d4313b03f6968a631da682274a723f5685c220006f6b89459849",
+    "seed": 20261204,
+    "settings": {
+      "limits": [
+        5000,
+        5000,
+        15000
+      ],
+      "ngram": [
+        1,
+        2
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    },
+    "source_sha256": {
+      "engineer_features.py": "785e6e6f29f31c66d631ba89e83c9a26518fde8f8a5b63e65668eda5bad2ccce",
+      "evaluate_feature_ablations.py": "7babe5d901de4f4285d97c156229d93ff392f756f6253fd21631354d21fadfef",
+      "evaluate_primary.py": "9ca1dadc1eb570699b23ee827de1efc59181036845d6f4d30b9b91b995ef9562",
+      "tfidf_preexperiment.py": "eab18974db82edabfa4464ce4ff0e16ec3f1a36e4f86d9913eb32a80428f6e56",
+      "validate_selected_features.py": "6e975105e08278d6a1ed6611bc5ebddbf138d3e8d0bc4036b8cad85bce64c727"
+    },
+    "thresholds": [
+      0.0,
+      -0.25,
+      0.25,
+      -0.5,
+      0.5
+    ],
+    "variants": [
+      "C",
+      "C_writing",
+      "C_all_numeric"
+    ]
+  },
+  "scope": "already-used validation; exploratory matched-budget feature comparison",
+  "selection_sha256": "36217cf106e36f592eda01d1e48bee79df078e2aa184f28491a53eb3ffe74013",
+  "training_rows": 13506,
+  "validation_rows": 2894
+}

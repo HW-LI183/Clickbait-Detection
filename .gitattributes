@@ -6,3 +6,6 @@
 output/validation_article_sources.csv text eol=lf
 output/matched_body*.csv text eol=lf
 output/matched_body*.json text eol=lf
+output/**/*.json text eol=lf
+output/experiment_archive/** -text
+output/final_report/** -text

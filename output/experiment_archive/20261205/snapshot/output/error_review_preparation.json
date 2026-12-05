@@ -1,0 +1,32 @@
+{
+  "inputs_sha256": {
+    "records.jsonl": "32565c7f5fbb19c8fe6b43e6aa93bb0087eb95f1cb02db5fada8bbf5b68ed8e8",
+    "split_manifest.jsonl": "bc2beac9643deaed65a9a775f6ab4734fc5136ad7162df7f549c4f7debe212cd"
+  },
+  "per_stratum": 20,
+  "pool_counts": {
+    "corrected": 158,
+    "introduced": 103,
+    "persistent_fn": 236,
+    "persistent_fp": 122
+  },
+  "prediction_hash_verification": {
+    "canonical_lf_sha256": "b463e62ea5da0845d4b044d63c08f6287a10cc2f0cfe4a2d0c90fb0f2516ea69",
+    "checkout_sha256": "ed28f67ae70ee3eeff5b5ff3db2b82178787e4500ca278a4fd832fd576d351a4",
+    "expected_sha256": "b463e62ea5da0845d4b044d63c08f6287a10cc2f0cfe4a2d0c90fb0f2516ea69"
+  },
+  "predictions_sha256": "ed28f67ae70ee3eeff5b5ff3db2b82178787e4500ca278a4fd832fd576d351a4",
+  "private_key_sha256": "f34a5fbc30b1a240a0afc882df4e6193d19475ff7791b953e54fc5cd951ffb66",
+  "protocol_sha256": "d68788447c06867592dcfed170b55ed9d93c9dd43d7e8ef38229b57e0ae07436",
+  "sample_counts": {
+    "corrected": 20,
+    "introduced": 20,
+    "persistent_fn": 20,
+    "persistent_fp": 20
+  },
+  "sample_rows": 80,
+  "scope": "balanced diagnostic sample; not an error-prevalence estimate",
+  "script_sha256": "680c91a7dc0ec9e3045c958b1ee60a9ddb8238914170f9e6e86f91314c17b1a1",
+  "seed": 20261204,
+  "status": "prepared; independent human reviews pending"
+}

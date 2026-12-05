@@ -1,0 +1,34 @@
+{
+  "F01_classical_replication": {
+    "caption": "C ranks above A and B for both models on both samples. The additional official archive covers the same December 2016-April 2017 period. This is not temporal or cross-source transfer. Both C conditions use at most 1,000 body words.",
+    "title": "Article gains repeat in the classical pipeline"
+  },
+  "F02_length_matched_models": {
+    "caption": "Secondary evaluation on the original, previously inspected test split. Linear models read exactly the same field strings as DistilBERT under the 512-subword policy. Small points are three seeds; whiskers are sample SD, not confidence intervals. Body text is further truncated in 58.2% of test posts.",
+    "title": "DistilBERT scores above length-matched word controls"
+  },
+  "F03_article_gain_intervals": {
+    "caption": "Points show C-A/C-B; whiskers show 95% duplicate-group bootstrap intervals. Original LR uses 2,894 test posts; official LR/SVM use 17,450 additional posts. DistilBERT averages three fixed seeds on the original secondary test, with a shorter input budget. Rows are separate estimates, not pooled evidence.",
+    "title": "Classical gains are clearer than the neural article increment"
+  },
+  "F04_feature_gains": {
+    "caption": "Training-only nested group evaluation: four outer, three inner folds. Large markers are mean paired gains; small points show the four outer-fold changes, not confidence intervals. Results are conditional on the historically selected word representation. See T05 for AP and every A/B/C character comparison.",
+    "title": "Seven writing cues are the strongest compact addition"
+  },
+  "F05_feature_validation": {
+    "caption": "Already-used validation split (n=2,894); parameters selected in training folds. Both Macro-F1 and AP improve with writing cues. All 15 add no further gain. For LR, writing cues reduce misses from 283 to 244 but increase false alarms from 182 to 214. These are exploratory results, not new primary test scores.",
+    "title": "More numeric features do not improve on seven writing cues"
+  },
+  "F06_errors_and_review": {
+    "caption": "Left: corrected and introduced errors in frozen test predictions; C-A adds headline and body. Right: final human-adjudicated flags in 80 deliberately selected cases. Categories overlap and are not population rates. Final labels match the corpus in 46 cases, differ in 30, and remain uncertain in four; no original label or primary result was changed.",
+    "title": "Article context fixes errors but does not remove data-quality concerns"
+  },
+  "F07_body_length": {
+    "caption": "Exploratory validation on the same 2,894 posts, with vocabularies fitted on training rows for each body cap. The 1,000-word condition reproduces primary C validation. This supports the chosen cap in this pipeline, not a universal optimum.",
+    "title": "Body-length gains taper after 1,000 words"
+  },
+  "F08_rating_disagreement": {
+    "caption": "Panels use different samples and disagreement definitions. Left uses primary test rating-standard-deviation quartiles with ties retained. Right uses validation rating halves at 0.5; clickbait prevalence is 41.1% versus 17.7%. Descriptive subgroup gaps do not isolate a causal effect of disagreement.",
+    "title": "Models score lower on posts with divided human ratings"
+  }
+}

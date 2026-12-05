@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "executable": "C:\\Users\\spide\\.codex\\worktrees\\pr3-readme-conflict\\clickbait detection\\data\\runtime\\python311\\python.exe",
+    "joblib": "1.6.0",
+    "numpy": "2.4.6",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "runtime_archive_sha256": "009d6bf7e3b2ddca3d784fa09f90fe54336d5b60f0e0f305c37f400bf83cfd3b",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1"
+  },
+  "frozen_models_verified": 6,
+  "frozen_test_rows_per_model": 2894,
+  "frozen_verification_command": "report_primary.py --warmups 0 --repeats 2; timing not treated as a new benchmark",
+  "frozen_verification_manifest_sha256": "e16598ec51a8d414d411cf77342535bedca6da7c1604c2cdbc51e0a5d38b0715",
+  "primary_result_table_canonical_lf_bytes_identical": true,
+  "published_validation_checkout_sha256": "b44a7e9d77d1fb63be02816a7adcfd95915cc723579906b16969143e351c2254",
+  "scope": "Reproduction only; no refitting or test-based selection",
+  "validation_canonical_lf_bytes_identical": true,
+  "validation_metrics_identical": true,
+  "validation_reproduction_sha256": "8ea0ff3df8c7b7dbbcc526da6eed978f3ef706d1fe2ba3fb5c5c5dd876de17a5"
+}

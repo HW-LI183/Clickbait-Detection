@@ -1,0 +1,1089 @@
+{
+  "T01_primary": {
+    "caption": "Primary evidence: 2,894 posts, 698 clickbait. C reads up to 1,000 body words.",
+    "headers": [
+      "Input",
+      "Model",
+      "Macro-F1",
+      "AP",
+      "Precision",
+      "Recall",
+      "FP",
+      "FN"
+    ],
+    "rows": [
+      [
+        "A",
+        "LR",
+        0.740915857301979,
+        0.6489073378635968,
+        0.656896551724138,
+        0.5458452722063037,
+        199,
+        317
+      ],
+      [
+        "A",
+        "SVM",
+        0.7461891606539903,
+        0.6504488778541199,
+        0.6408227848101266,
+        0.5802292263610315,
+        227,
+        293
+      ],
+      [
+        "B",
+        "LR",
+        0.726975473676793,
+        0.614255923386449,
+        0.5969924812030075,
+        0.5687679083094556,
+        268,
+        301
+      ],
+      [
+        "B",
+        "SVM",
+        0.7393762331417832,
+        0.6523405768946452,
+        0.6423841059602649,
+        0.5558739255014327,
+        216,
+        310
+      ],
+      [
+        "C",
+        "LR",
+        0.767617290532993,
+        0.7027422646060545,
+        0.7068062827225131,
+        0.5802292263610315,
+        168,
+        293
+      ],
+      [
+        "C",
+        "SVM",
+        0.772674406524468,
+        0.705352572337197,
+        0.685214626391097,
+        0.6174785100286533,
+        198,
+        267
+      ]
+    ],
+    "sources": [
+      "output/primary_evaluation.json"
+    ],
+    "title": "Frozen Primary Test"
+  },
+  "T02_official_holdout": {
+    "caption": "Frozen inference on 17,450 de-overlapped posts. Same benchmark and period, not temporal or cross-source transfer.",
+    "headers": [
+      "Input",
+      "Model",
+      "Macro-F1",
+      "AP",
+      "Precision",
+      "Recall",
+      "FP",
+      "FN"
+    ],
+    "rows": [
+      [
+        "A",
+        "LR",
+        0.7356284282109513,
+        0.626805861666384,
+        0.637915543575921,
+        0.5353103794923347,
+        1209,
+        1849
+      ],
+      [
+        "A",
+        "SVM",
+        0.7420312691618585,
+        0.6291234544313438,
+        0.6204004329004329,
+        0.5762754460919829,
+        1403,
+        1686
+      ],
+      [
+        "B",
+        "LR",
+        0.7221668240917907,
+        0.5884446837998084,
+        0.5704260651629073,
+        0.5720030158331239,
+        1714,
+        1703
+      ],
+      [
+        "B",
+        "SVM",
+        0.7361198401121372,
+        0.6263839125668178,
+        0.6215835446604677,
+        0.5544106559437044,
+        1343,
+        1773
+      ],
+      [
+        "C",
+        "LR",
+        0.7565042929904793,
+        0.6783066621206251,
+        0.6755943424616311,
+        0.564212113596381,
+        1078,
+        1734
+      ],
+      [
+        "C",
+        "SVM",
+        0.761615425462048,
+        0.6811794696964261,
+        0.6575682382133995,
+        0.5993968333752199,
+        1242,
+        1594
+      ]
+    ],
+    "sources": [
+      "output/official_holdout/summary.json"
+    ],
+    "title": "Additional Official Holdout"
+  },
+  "T03_length_matched": {
+    "caption": "Same 2,894 test posts previously inspected. All models see identical field strings under the 512-subword policy. SD is seed variability, not a confidence interval. No seven-cue writing block is included in these linear controls.",
+    "headers": [
+      "Input",
+      "Model",
+      "Macro-F1",
+      "Seed SD",
+      "AP"
+    ],
+    "rows": [
+      [
+        "A",
+        "LR",
+        0.740915857301979,
+        "n/a",
+        0.6489073378635968
+      ],
+      [
+        "A",
+        "SVM",
+        0.7461891606539903,
+        "n/a",
+        0.6504488778541199
+      ],
+      [
+        "A",
+        "DistilBERT (3 seeds)",
+        0.7956260414884362,
+        0.0019183491372856938,
+        0.7653084900695114
+      ],
+      [
+        "B",
+        "LR",
+        0.726634380319558,
+        "n/a",
+        0.6140459513525338
+      ],
+      [
+        "B",
+        "SVM",
+        0.7383852682487863,
+        "n/a",
+        0.6526682484148587
+      ],
+      [
+        "B",
+        "DistilBERT (3 seeds)",
+        0.7985073612817841,
+        0.0015963748952418546,
+        0.7513534384559496
+      ],
+      [
+        "C",
+        "LR",
+        0.7373306289535346,
+        "n/a",
+        0.6499449198341878
+      ],
+      [
+        "C",
+        "SVM",
+        0.7486533391279651,
+        "n/a",
+        0.6828629566928939
+      ],
+      [
+        "C",
+        "DistilBERT (3 seeds)",
+        0.8035671049875784,
+        0.0035443151848820707,
+        0.7636138484592276
+      ]
+    ],
+    "sources": [
+      "output/transformer_benchmark/summary.json"
+    ],
+    "title": "Length-Matched Secondary Test"
+  },
+  "T04_contrasts": {
+    "caption": "Absolute Macro-F1 differences, not relative percentages. All intervals resample duplicate groups, conditional on fitted models. DistilBERT contrasts average three fixed seeds. Different samples and length budgets must not be pooled. Only LR primary intervals are available in the primary result.",
+    "headers": [
+      "Evaluation",
+      "Model",
+      "Contrast",
+      "Difference",
+      "95% lower",
+      "95% upper"
+    ],
+    "rows": [
+      [
+        "Original test",
+        "LR",
+        "C-A",
+        0.026701433231014038,
+        0.010094895784835032,
+        0.04481058684968049
+      ],
+      [
+        "Original test",
+        "LR",
+        "C-B",
+        0.04064181685619994,
+        0.023993542246663904,
+        0.05864743850969361
+      ],
+      [
+        "Official holdout",
+        "LR",
+        "C-A",
+        0.020875864779527964,
+        0.013916469495595043,
+        0.02779570474893094
+      ],
+      [
+        "Official holdout",
+        "LR",
+        "C-B",
+        0.034337468898688606,
+        0.02688400656295723,
+        0.04174731060829208
+      ],
+      [
+        "Official holdout",
+        "SVM",
+        "C-A",
+        0.019584156300189504,
+        0.012643332456776613,
+        0.026262927125756803
+      ],
+      [
+        "Official holdout",
+        "SVM",
+        "C-B",
+        0.02549558534991081,
+        0.019631297930098622,
+        0.03146536741268698
+      ],
+      [
+        "Secondary test",
+        "DistilBERT mean",
+        "C-A",
+        0.00794106349914229,
+        -0.0008016631492108654,
+        0.0167817928879743
+      ],
+      [
+        "Secondary test",
+        "DistilBERT mean",
+        "C-B",
+        0.005059743705794355,
+        -0.003327832585993363,
+        0.013323212960042623
+      ]
+    ],
+    "sources": [
+      "output/primary_evaluation.json",
+      "output/official_holdout/summary.json",
+      "output/transformer_benchmark/summary.json"
+    ],
+    "title": "Article Gains and Uncertainty"
+  },
+  "T05_nested_features": {
+    "caption": "13,506 training posts; four outer / three inner group folds. Changes use each variant's own A/B/C baseline. Word configuration was selected earlier on full training data. Fold SD and four-fold agreement are not independent replication or confidence intervals.",
+    "headers": [
+      "Variant",
+      "Model",
+      "Mean F1",
+      "Fold SD",
+      "F1 gain (points)",
+      "Positive folds / 4",
+      "Mean AP",
+      "AP gain (points)"
+    ],
+    "rows": [
+      [
+        "A",
+        "SVM",
+        0.7205435850167647,
+        0.0169745109880282,
+        0.0,
+        0,
+        0.615966370032756,
+        0.0
+      ],
+      [
+        "A",
+        "LR",
+        0.711919204636577,
+        0.010434688123345214,
+        0.0,
+        0,
+        0.6054048662666002,
+        0.0
+      ],
+      [
+        "A_char",
+        "SVM",
+        0.7350377973602672,
+        0.015377572234094007,
+        1.4494212343502344,
+        4,
+        0.6338579467170425,
+        1.789157668428651
+      ],
+      [
+        "A_char",
+        "LR",
+        0.7226789383023927,
+        0.009980275935511424,
+        1.075973366581573,
+        4,
+        0.6199538523451271,
+        1.4548986078526838
+      ],
+      [
+        "B",
+        "SVM",
+        0.7099015197425823,
+        0.01610360250365156,
+        0.0,
+        0,
+        0.6015057246997088,
+        0.0
+      ],
+      [
+        "B",
+        "LR",
+        0.7057968926023689,
+        0.014957327747953213,
+        0.0,
+        0,
+        0.5911607117897417,
+        0.0
+      ],
+      [
+        "B_char",
+        "SVM",
+        0.72906013136376,
+        0.014463437452342853,
+        1.915861162117774,
+        4,
+        0.6266341873060493,
+        2.5128462606340496
+      ],
+      [
+        "B_char",
+        "LR",
+        0.7238786928253973,
+        0.013074361705679834,
+        1.808180022302841,
+        4,
+        0.6132065890229694,
+        2.2045877233227706
+      ],
+      [
+        "C",
+        "SVM",
+        0.7475303133295222,
+        0.006531196613424324,
+        0.0,
+        0,
+        0.6685119311474538,
+        0.0
+      ],
+      [
+        "C",
+        "LR",
+        0.7382361057030421,
+        0.009070364595155615,
+        0.0,
+        0,
+        0.6542885982969148,
+        0.0
+      ],
+      [
+        "C_all_numeric",
+        "SVM",
+        0.76731497640359,
+        0.0015248294465063982,
+        1.9784663074067732,
+        4,
+        0.699573162228187,
+        3.1061231080733136
+      ],
+      [
+        "C_all_numeric",
+        "LR",
+        0.7649511345941478,
+        0.0037645790029516434,
+        2.6715028891105637,
+        4,
+        0.6975910355317385,
+        4.330243723482383
+      ],
+      [
+        "C_char",
+        "SVM",
+        0.75609881208179,
+        0.008465687244059885,
+        0.8568498752267728,
+        4,
+        0.6800457046299213,
+        1.153377348246745
+      ],
+      [
+        "C_char",
+        "LR",
+        0.743985944337916,
+        0.004267743662974645,
+        0.57498386348738,
+        3,
+        0.6693107708481889,
+        1.5022172551274053
+      ],
+      [
+        "C_cosine",
+        "SVM",
+        0.7576741514809093,
+        0.007950747063933143,
+        1.0143838151387112,
+        4,
+        0.6821259211150965,
+        1.3613989967642681
+      ],
+      [
+        "C_cosine",
+        "LR",
+        0.7533153194016267,
+        0.007762973847034625,
+        1.5079213698584533,
+        4,
+        0.6770128480026956,
+        2.272424970578091
+      ],
+      [
+        "C_length",
+        "SVM",
+        0.7481163916403879,
+        0.006155286607698675,
+        0.058607831086582296,
+        2,
+        0.6691784909916898,
+        0.06665598442359144
+      ],
+      [
+        "C_length",
+        "LR",
+        0.7398537771625474,
+        0.008559606631558605,
+        0.16176714595051989,
+        3,
+        0.66048140196271,
+        0.6192803665795138
+      ],
+      [
+        "C_overlap",
+        "SVM",
+        0.7567755768604021,
+        0.008691533260010475,
+        0.9245263530879899,
+        4,
+        0.6796102810385102,
+        1.1098349891056318
+      ],
+      [
+        "C_overlap",
+        "LR",
+        0.7446911593282477,
+        0.010192597393801529,
+        0.6455053625205542,
+        3,
+        0.6665483194342485,
+        1.2259721137333812
+      ],
+      [
+        "C_relations",
+        "SVM",
+        0.7596514622165413,
+        0.005609390610035134,
+        1.212114888701918,
+        4,
+        0.6830047207360094,
+        1.4492789588555488
+      ],
+      [
+        "C_relations",
+        "LR",
+        0.7486386973936652,
+        0.014005073422521167,
+        1.0402591690622909,
+        4,
+        0.6736460705145533,
+        1.935747221763856
+      ],
+      [
+        "C_writing",
+        "SVM",
+        0.766261469619077,
+        0.003658924642295578,
+        1.873115628955477,
+        4,
+        0.6925199978204877,
+        2.400806667303396
+      ],
+      [
+        "C_writing",
+        "LR",
+        0.764225845196173,
+        0.0037816428782511354,
+        2.598973949313077,
+        4,
+        0.6897626513347952,
+        3.5474053037880484
+      ]
+    ],
+    "sources": [
+      "output/exploratory_features/summary.json"
+    ],
+    "title": "Training-Only Feature Comparisons"
+  },
+  "T06_feature_validation": {
+    "caption": "Exploratory results on the already-used 2,894-post validation set. Parameters and thresholds selected within training folds. Seven cues improve F1/AP but increase false alarms while reducing misses.",
+    "headers": [
+      "Features",
+      "Model",
+      "Macro-F1",
+      "AP",
+      "Precision",
+      "Recall",
+      "FP",
+      "FN"
+    ],
+    "rows": [
+      [
+        "Word baseline",
+        "LR",
+        0.7689699625413768,
+        0.6946358605487629,
+        0.6956521739130435,
+        0.5951359084406295,
+        182,
+        283
+      ],
+      [
+        "Word baseline",
+        "SVM",
+        0.7723445404663033,
+        0.6975729816593608,
+        0.6717325227963525,
+        0.6323319027181689,
+        216,
+        257
+      ],
+      [
+        "Seven writing cues",
+        "LR",
+        0.7807923844301554,
+        0.71043935183911,
+        0.680119581464873,
+        0.6509298998569385,
+        214,
+        244
+      ],
+      [
+        "Seven writing cues",
+        "SVM",
+        0.7848035949352306,
+        0.714539993844854,
+        0.6652777777777777,
+        0.6852646638054364,
+        241,
+        220
+      ],
+      [
+        "All 15 numeric features",
+        "LR",
+        0.7800570327756722,
+        0.7053645655939041,
+        0.6780923994038748,
+        0.6509298998569385,
+        216,
+        244
+      ],
+      [
+        "All 15 numeric features",
+        "SVM",
+        0.784768601175839,
+        0.7089150825559103,
+        0.6585365853658537,
+        0.6952789699570815,
+        252,
+        213
+      ]
+    ],
+    "sources": [
+      "output/feature_validation/summary.json"
+    ],
+    "title": "Feature Validation and Error Trade-Off"
+  },
+  "T07_early_relations": {
+    "caption": "Exploratory validation; original classifier settings and thresholds reused. F1 rises but AP falls for both classifiers. Unlike the later nested experiment, each variant was not separately tuned. Preserve this negative AP result.",
+    "headers": [
+      "Features",
+      "Model",
+      "Macro-F1",
+      "AP"
+    ],
+    "rows": [
+      [
+        "Original C",
+        "LR",
+        0.7689699625413768,
+        0.6946358605487629
+      ],
+      [
+        "C plus four relations",
+        "LR",
+        0.7723983206300673,
+        0.6861932272246165
+      ],
+      [
+        "Original C",
+        "SVM",
+        0.7723445404663033,
+        0.6975729816593608
+      ],
+      [
+        "C plus four relations",
+        "SVM",
+        0.783664437590174,
+        0.6928019370910059
+      ]
+    ],
+    "sources": [
+      "output/report_validation_sensitivities.json"
+    ],
+    "title": "Earlier Fixed-Settings Relationship Check"
+  },
+  "T08_error_transitions": {
+    "caption": "Same 2,894 frozen test posts. C-A adds both headline and body. FP/FN counts for every input are in T01. Counts do not establish a semantic mechanism.",
+    "headers": [
+      "Model",
+      "Change",
+      "Corrected",
+      "Introduced",
+      "Net fewer errors"
+    ],
+    "rows": [
+      [
+        "LR",
+        "B-A",
+        110,
+        163,
+        -53
+      ],
+      [
+        "LR",
+        "C-A",
+        158,
+        103,
+        55
+      ],
+      [
+        "SVM",
+        "B-A",
+        75,
+        81,
+        -6
+      ],
+      [
+        "SVM",
+        "C-A",
+        157,
+        102,
+        55
+      ]
+    ],
+    "sources": [
+      "output/frozen_primary/error_analysis_summary.json"
+    ],
+    "title": "Frozen Test Error Changes"
+  },
+  "T09_human_diagnostics": {
+    "caption": "Selected balanced diagnostic sample: 80 posts, 20 per error-transition stratum. Categories overlap. Counts are not corpus-wide prevalence estimates.",
+    "headers": [
+      "Issue",
+      "Flagged",
+      "Not flagged",
+      "Uncertain"
+    ],
+    "rows": [
+      [
+        "charged wording",
+        23,
+        57,
+        0
+      ],
+      [
+        "extraction noise",
+        53,
+        27,
+        0
+      ],
+      [
+        "label ambiguous",
+        17,
+        63,
+        0
+      ],
+      [
+        "other issue",
+        28,
+        52,
+        0
+      ],
+      [
+        "possible truncation",
+        21,
+        59,
+        0
+      ],
+      [
+        "vague or ironic teaser",
+        30,
+        50,
+        0
+      ]
+    ],
+    "sources": [
+      "output/error_adjudication/summary.json"
+    ],
+    "title": "Final Human Diagnostic Review"
+  },
+  "T10_human_labels": {
+    "caption": "Disagreements identify annotation-review candidates, not proven corpus errors. No original label, prediction or primary metric was changed.",
+    "headers": [
+      "Measure",
+      "Value",
+      "Denominator / meaning"
+    ],
+    "rows": [
+      [
+        "Initial agreement",
+        0.725,
+        "80 independent paired judgments"
+      ],
+      [
+        "Initial Cohen kappa",
+        0.4685990338164251,
+        "Chance-adjusted first-round agreement"
+      ],
+      [
+        "Final matches corpus",
+        46,
+        "76 determinate cases"
+      ],
+      [
+        "Final differs from corpus",
+        30,
+        "76 determinate cases"
+      ],
+      [
+        "Final uncertain",
+        4,
+        "80 reviewed posts"
+      ]
+    ],
+    "sources": [
+      "output/error_adjudication/summary.json"
+    ],
+    "title": "Human Review Labels and Agreement"
+  },
+  "T11_body_length": {
+    "caption": "Exploratory validation, separately fitted vocabularies. Gains taper after 1,000 words in this pipeline; this does not establish a universal optimal cap.",
+    "headers": [
+      "Body cap (words)",
+      "Model",
+      "Macro-F1",
+      "AP"
+    ],
+    "rows": [
+      [
+        200,
+        "LR",
+        0.740348947680673,
+        0.6500713713912357
+      ],
+      [
+        200,
+        "SVM",
+        0.7490320207206846,
+        0.6527802981566945
+      ],
+      [
+        500,
+        "LR",
+        0.7547939387903033,
+        0.6863693772175501
+      ],
+      [
+        500,
+        "SVM",
+        0.7656042406488752,
+        0.6900813381417586
+      ],
+      [
+        1000,
+        "LR",
+        0.7689699625413768,
+        0.6946358605487629
+      ],
+      [
+        1000,
+        "SVM",
+        0.7723445404663033,
+        0.6975729816593608
+      ],
+      [
+        1500,
+        "LR",
+        0.7688530097353626,
+        0.6970581360899634
+      ],
+      [
+        1500,
+        "SVM",
+        0.7736726994877694,
+        0.6996066271428546
+      ]
+    ],
+    "sources": [
+      "output/report_validation_sensitivities.json"
+    ],
+    "title": "Body Length Sensitivity"
+  },
+  "T12_rating_disagreement": {
+    "caption": "Rating halves split at 0.5. Groups differ in clickbait prevalence, so the score gap cannot be attributed solely to disagreement. Primary test quartile groups use a different definition and are retained in the archived error summary.",
+    "headers": [
+      "Validation group",
+      "Posts",
+      "Clickbait",
+      "Clickbait prevalence",
+      "Model",
+      "Macro-F1"
+    ],
+    "rows": [
+      [
+        "split_3_to_2",
+        801,
+        329,
+        0.4107365792759051,
+        "LR",
+        0.6274798017516464
+      ],
+      [
+        "split_3_to_2",
+        801,
+        329,
+        0.4107365792759051,
+        "SVM",
+        0.6382960931228259
+      ],
+      [
+        "agreement_4_or_5",
+        2093,
+        370,
+        0.1767797419971333,
+        "LR",
+        0.8406826809074515
+      ],
+      [
+        "agreement_4_or_5",
+        2093,
+        370,
+        0.1767797419971333,
+        "SVM",
+        0.8376505742119512
+      ]
+    ],
+    "sources": [
+      "output/report_validation_sensitivities.json",
+      "output/frozen_primary/error_analysis_summary.json"
+    ],
+    "title": "Rating Disagreement Subgroups"
+  },
+  "T13_historical_swaps": {
+    "caption": "Historical exploratory validation only; no new swaps performed. Same-host reviewed topic subset has only 14 posts with no aggregate difference. The broader score drop is not proof of semantic matching. Reviewed topic fit was AI-assisted, without independent adjudication.",
+    "headers": [
+      "Matching",
+      "Posts",
+      "Model",
+      "Correct body",
+      "Swapped body",
+      "Difference",
+      "95% pair CI"
+    ],
+    "rows": [
+      [
+        "Lexical/length matching",
+        1552,
+        "LR",
+        0.7859283004891506,
+        0.6821747827304748,
+        0.1037535177586758,
+        "[0.07734616575829285, 0.13240209238382342]"
+      ],
+      [
+        "Lexical/length matching",
+        1552,
+        "SVM",
+        0.793988377923955,
+        0.6924662148773432,
+        0.10152216304661188,
+        "[0.07708459315924493, 0.12860157663117727]"
+      ],
+      [
+        "Same-host matching",
+        76,
+        "LR",
+        0.8042401426590053,
+        0.7316718587746625,
+        0.07256828388434289,
+        "[-0.015454139201506067, 0.1641527588652768]"
+      ],
+      [
+        "Same-host matching",
+        76,
+        "SVM",
+        0.8211764705882353,
+        0.7741232415296215,
+        0.047053229058613755,
+        "[-0.03740702860091417, 0.13049547805425005]"
+      ],
+      [
+        "Reviewed topic subset: matched_body",
+        14,
+        "LR",
+        0.8571428571428571,
+        0.8571428571428571,
+        0.0,
+        "Not estimated"
+      ],
+      [
+        "Reviewed topic subset: matched_body",
+        14,
+        "SVM",
+        0.8571428571428571,
+        0.8571428571428571,
+        0.0,
+        "Not estimated"
+      ],
+      [
+        "Reviewed topic subset: matched_body_topic_only",
+        42,
+        "LR",
+        0.9631255487269534,
+        0.8893766461808603,
+        0.07374890254609312,
+        "Not estimated"
+      ],
+      [
+        "Reviewed topic subset: matched_body_topic_only",
+        42,
+        "SVM",
+        0.8979757085020244,
+        0.9292929292929293,
+        -0.03131722079090493,
+        "Not estimated"
+      ]
+    ],
+    "sources": [
+      "output/matched_body_validation.json",
+      "output/matched_body_topic_only_validation.json",
+      "output/matched_body_reviewed_validation.json"
+    ],
+    "title": "Historical Body Replacement Checks"
+  },
+  "T14_inference_cost": {
+    "caption": "Historical machine-specific benchmark: 2 warmups, 10 repeats, 2,894-post batch. Includes TF-IDF and inference, excludes loading, network retrieval and extraction. No matched Transformer latency was measured.",
+    "headers": [
+      "Input",
+      "Model",
+      "Median batch ms",
+      "Median ms / post"
+    ],
+    "rows": [
+      [
+        "A",
+        "LR",
+        31.67705,
+        0.010945767104353837
+      ],
+      [
+        "A",
+        "SVM",
+        32.36835,
+        0.011184640635798203
+      ],
+      [
+        "B",
+        "LR",
+        62.168049999999994,
+        0.021481703524533515
+      ],
+      [
+        "B",
+        "SVM",
+        62.4901,
+        0.021592985487214927
+      ],
+      [
+        "C",
+        "LR",
+        1212.4335999999998,
+        0.41894733932273664
+      ],
+      [
+        "C",
+        "SVM",
+        1188.7946,
+        0.4107790601243953
+      ]
+    ],
+    "sources": [
+      "output/report_assets/inference_time.json"
+    ],
+    "title": "Frozen Classical Inference Cost"
+  }
+}

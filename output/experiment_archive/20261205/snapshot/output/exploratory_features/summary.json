@@ -1,0 +1,5205 @@
+{
+  "fingerprint_sha256": "6e95c24d6367707e2cb2f04491989b2e4bd2cb4cecfdaea2de4adc6a401bb4c9",
+  "folds": [
+    {
+      "cells": {
+        "A/linear_svm": {
+          "average_precision": 0.6423833657158126,
+          "clickbait_f1": 0.6018396846254928,
+          "clickbait_precision": 0.6478076379066479,
+          "clickbait_recall": 0.561963190184049,
+          "confusion_matrix": [
+            [
+              2313,
+              249
+            ],
+            [
+              357,
+              458
+            ]
+          ],
+          "dimensions": 5000,
+          "macro_f1": 0.7430069982760491,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7120218618014293,
+            "threshold": -0.25
+          }
+        },
+        "A/logistic_regression": {
+          "average_precision": 0.6059164955435233,
+          "clickbait_f1": 0.5853658536585366,
+          "clickbait_precision": 0.5818181818181818,
+          "clickbait_recall": 0.588957055214724,
+          "confusion_matrix": [
+            [
+              2217,
+              345
+            ],
+            [
+              335,
+              480
+            ]
+          ],
+          "dimensions": 5000,
+          "macro_f1": 0.7261987657029484,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7061432701505073,
+            "threshold": -0.5
+          }
+        },
+        "A_char/linear_svm": {
+          "average_precision": 0.6588988258990285,
+          "clickbait_f1": 0.6213592233009708,
+          "clickbait_precision": 0.6575342465753424,
+          "clickbait_recall": 0.588957055214724,
+          "confusion_matrix": [
+            [
+              2312,
+              250
+            ],
+            [
+              335,
+              480
+            ]
+          ],
+          "dimensions": 30000,
+          "macro_f1": 0.7545267992104777,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7205690993772708,
+            "threshold": -0.25
+          }
+        },
+        "A_char/logistic_regression": {
+          "average_precision": 0.6341263794683191,
+          "clickbait_f1": 0.5930087390761548,
+          "clickbait_precision": 0.6035578144853876,
+          "clickbait_recall": 0.5828220858895705,
+          "confusion_matrix": [
+            [
+              2250,
+              312
+            ],
+            [
+              340,
+              475
+            ]
+          ],
+          "dimensions": 30000,
+          "macro_f1": 0.7332279720225494,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7214793102026998,
+            "threshold": -0.5
+          }
+        },
+        "B/linear_svm": {
+          "average_precision": 0.6366228204242723,
+          "clickbait_f1": 0.5803040317250495,
+          "clickbait_precision": 0.6289398280802292,
+          "clickbait_recall": 0.5386503067484663,
+          "confusion_matrix": [
+            [
+              2303,
+              259
+            ],
+            [
+              376,
+              439
+            ]
+          ],
+          "dimensions": 10000,
+          "macro_f1": 0.7295719738858027,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7050959665137492,
+            "threshold": -0.25
+          }
+        },
+        "B/logistic_regression": {
+          "average_precision": 0.6059209326654335,
+          "clickbait_f1": 0.5781151170145478,
+          "clickbait_precision": 0.5966057441253264,
+          "clickbait_recall": 0.5607361963190184,
+          "confusion_matrix": [
+            [
+              2253,
+              309
+            ],
+            [
+              358,
+              457
+            ]
+          ],
+          "dimensions": 10000,
+          "macro_f1": 0.7245881983680896,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7016415592410826,
+            "threshold": -0.5
+          }
+        },
+        "B_char/linear_svm": {
+          "average_precision": 0.6579248546919562,
+          "clickbait_f1": 0.6145900581020013,
+          "clickbait_precision": 0.6485013623978202,
+          "clickbait_recall": 0.5840490797546012,
+          "confusion_matrix": [
+            [
+              2304,
+              258
+            ],
+            [
+              339,
+              476
+            ]
+          ],
+          "dimensions": 35000,
+          "macro_f1": 0.7499463258809718,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7183613327380739,
+            "threshold": -0.25
+          }
+        },
+        "B_char/logistic_regression": {
+          "average_precision": 0.633770025705656,
+          "clickbait_f1": 0.6060606060606061,
+          "clickbait_precision": 0.6241872561768531,
+          "clickbait_recall": 0.588957055214724,
+          "confusion_matrix": [
+            [
+              2273,
+              289
+            ],
+            [
+              335,
+              480
+            ]
+          ],
+          "dimensions": 35000,
+          "macro_f1": 0.742682140554481,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7161440319475618,
+            "threshold": -0.5
+          }
+        },
+        "C/linear_svm": {
+          "average_precision": 0.6853033458522616,
+          "clickbait_f1": 0.6229720960415315,
+          "clickbait_precision": 0.6611570247933884,
+          "clickbait_recall": 0.588957055214724,
+          "confusion_matrix": [
+            [
+              2316,
+              246
+            ],
+            [
+              335,
+              480
+            ]
+          ],
+          "dimensions": 25000,
+          "macro_f1": 0.7557599785789856,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7431603592345809,
+            "threshold": -0.25
+          }
+        },
+        "C/logistic_regression": {
+          "average_precision": 0.6821198292320992,
+          "clickbait_f1": 0.6131191432396251,
+          "clickbait_precision": 0.6745213549337261,
+          "clickbait_recall": 0.561963190184049,
+          "confusion_matrix": [
+            [
+              2341,
+              221
+            ],
+            [
+              357,
+              458
+            ]
+          ],
+          "dimensions": 25000,
+          "macro_f1": 0.7516166058403448,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7391269783087199,
+            "threshold": -0.5
+          }
+        },
+        "C_all_numeric/linear_svm": {
+          "average_precision": 0.699911315247869,
+          "clickbait_f1": 0.6499694563225412,
+          "clickbait_precision": 0.6472019464720195,
+          "clickbait_recall": 0.652760736196319,
+          "confusion_matrix": [
+            [
+              2272,
+              290
+            ],
+            [
+              283,
+              532
+            ]
+          ],
+          "dimensions": 25015,
+          "macro_f1": 0.7689948903656872,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7677181942981743,
+            "threshold": -0.25
+          }
+        },
+        "C_all_numeric/logistic_regression": {
+          "average_precision": 0.6977455300995556,
+          "clickbait_f1": 0.6365979381443299,
+          "clickbait_precision": 0.6702849389416553,
+          "clickbait_recall": 0.6061349693251534,
+          "confusion_matrix": [
+            [
+              2319,
+              243
+            ],
+            [
+              321,
+              494
+            ]
+          ],
+          "dimensions": 25015,
+          "macro_f1": 0.7640890498103425,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7656583645900371,
+            "threshold": -0.5
+          }
+        },
+        "C_char/linear_svm": {
+          "average_precision": 0.6973371188052627,
+          "clickbait_f1": 0.634900193174501,
+          "clickbait_precision": 0.6680216802168022,
+          "clickbait_recall": 0.6049079754601226,
+          "confusion_matrix": [
+            [
+              2317,
+              245
+            ],
+            [
+              322,
+              493
+            ]
+          ],
+          "dimensions": 50000,
+          "macro_f1": 0.7629413482696192,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7472285083605209,
+            "threshold": -0.25
+          }
+        },
+        "C_char/logistic_regression": {
+          "average_precision": 0.6795182378059318,
+          "clickbait_f1": 0.617906683480454,
+          "clickbait_precision": 0.6355382619974059,
+          "clickbait_recall": 0.6012269938650306,
+          "confusion_matrix": [
+            [
+              2281,
+              281
+            ],
+            [
+              325,
+              490
+            ]
+          ],
+          "dimensions": 50000,
+          "macro_f1": 0.7503233107804747,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7463492319211472,
+            "threshold": -0.5
+          }
+        },
+        "C_cosine/linear_svm": {
+          "average_precision": 0.6974991532654484,
+          "clickbait_f1": 0.6350592638802246,
+          "clickbait_precision": 0.6459390862944162,
+          "clickbait_recall": 0.6245398773006134,
+          "confusion_matrix": [
+            [
+              2283,
+              279
+            ],
+            [
+              306,
+              509
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7607445416663791,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7553550275504914,
+            "threshold": -0.25
+          }
+        },
+        "C_cosine/logistic_regression": {
+          "average_precision": 0.6933404978181446,
+          "clickbait_f1": 0.628719275549806,
+          "clickbait_precision": 0.66484268125855,
+          "clickbait_recall": 0.596319018404908,
+          "confusion_matrix": [
+            [
+              2317,
+              245
+            ],
+            [
+              329,
+              486
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7592521108931826,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7507232447720195,
+            "threshold": -0.5
+          }
+        },
+        "C_length/linear_svm": {
+          "average_precision": 0.6859124017702144,
+          "clickbait_f1": 0.6207792207792208,
+          "clickbait_precision": 0.6593103448275862,
+          "clickbait_recall": 0.5865030674846625,
+          "confusion_matrix": [
+            [
+              2315,
+              247
+            ],
+            [
+              337,
+              478
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7543865417283139,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7418128249596894,
+            "threshold": -0.25
+          }
+        },
+        "C_length/logistic_regression": {
+          "average_precision": 0.6830083612550027,
+          "clickbait_f1": 0.6135298057602143,
+          "clickbait_precision": 0.6755162241887905,
+          "clickbait_recall": 0.561963190184049,
+          "confusion_matrix": [
+            [
+              2342,
+              220
+            ],
+            [
+              357,
+              458
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7519274195119262,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7390317728010217,
+            "threshold": -0.5
+          }
+        },
+        "C_overlap/linear_svm": {
+          "average_precision": 0.6900717620364818,
+          "clickbait_f1": 0.6347003154574132,
+          "clickbait_precision": 0.6532467532467533,
+          "clickbait_recall": 0.6171779141104294,
+          "confusion_matrix": [
+            [
+              2295,
+              267
+            ],
+            [
+              312,
+              503
+            ]
+          ],
+          "dimensions": 25002,
+          "macro_f1": 0.7613431931320729,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7514542690590439,
+            "threshold": -0.25
+          }
+        },
+        "C_overlap/logistic_regression": {
+          "average_precision": 0.6723572673550521,
+          "clickbait_f1": 0.6162570888468809,
+          "clickbait_precision": 0.633419689119171,
+          "clickbait_recall": 0.6,
+          "confusion_matrix": [
+            [
+              2279,
+              283
+            ],
+            [
+              326,
+              489
+            ]
+          ],
+          "dimensions": 25002,
+          "macro_f1": 0.7491968625964616,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7447515886622652,
+            "threshold": -0.5
+          }
+        },
+        "C_relations/linear_svm": {
+          "average_precision": 0.6973573589400505,
+          "clickbait_f1": 0.6426351771286514,
+          "clickbait_precision": 0.6511335012594458,
+          "clickbait_recall": 0.6343558282208589,
+          "confusion_matrix": [
+            [
+              2285,
+              277
+            ],
+            [
+              298,
+              517
+            ]
+          ],
+          "dimensions": 25004,
+          "macro_f1": 0.7654380939093208,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7533448909376488,
+            "threshold": -0.25
+          }
+        },
+        "C_relations/logistic_regression": {
+          "average_precision": 0.6933315406566876,
+          "clickbait_f1": 0.6399482870071105,
+          "clickbait_precision": 0.6762295081967213,
+          "clickbait_recall": 0.6073619631901841,
+          "confusion_matrix": [
+            [
+              2325,
+              237
+            ],
+            [
+              320,
+              495
+            ]
+          ],
+          "dimensions": 25004,
+          "macro_f1": 0.7664884511663169,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7483402842251229,
+            "threshold": -0.5
+          }
+        },
+        "C_writing/linear_svm": {
+          "average_precision": 0.6967943634793732,
+          "clickbait_f1": 0.6404907975460122,
+          "clickbait_precision": 0.6404907975460122,
+          "clickbait_recall": 0.6404907975460122,
+          "confusion_matrix": [
+            [
+              2269,
+              293
+            ],
+            [
+              293,
+              522
+            ]
+          ],
+          "dimensions": 25007,
+          "macro_f1": 0.7630635096239038,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7679248635992982,
+            "threshold": -0.25
+          }
+        },
+        "C_writing/logistic_regression": {
+          "average_precision": 0.6925397489806258,
+          "clickbait_f1": 0.634020618556701,
+          "clickbait_precision": 0.6675712347354138,
+          "clickbait_recall": 0.603680981595092,
+          "confusion_matrix": [
+            [
+              2317,
+              245
+            ],
+            [
+              323,
+              492
+            ]
+          ],
+          "dimensions": 25007,
+          "macro_f1": 0.762415922504033,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7631424913903313,
+            "threshold": -0.5
+          }
+        }
+      },
+      "fingerprint_sha256": "6e95c24d6367707e2cb2f04491989b2e4bd2cb4cecfdaea2de4adc6a401bb4c9",
+      "fit_rows": 10129,
+      "fold": 0,
+      "held_rows": 3377
+    },
+    {
+      "cells": {
+        "A/linear_svm": {
+          "average_precision": 0.6234573362363052,
+          "clickbait_f1": 0.57180675049636,
+          "clickbait_precision": 0.6206896551724138,
+          "clickbait_recall": 0.5300613496932516,
+          "confusion_matrix": [
+            [
+              2296,
+              264
+            ],
+            [
+              383,
+              432
+            ]
+          ],
+          "dimensions": 5000,
+          "macro_f1": 0.7241549499761815,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7105638865774587,
+            "threshold": -0.25
+          }
+        },
+        "A/logistic_regression": {
+          "average_precision": 0.6241870756582774,
+          "clickbait_f1": 0.5459610027855153,
+          "clickbait_precision": 0.6312399355877617,
+          "clickbait_recall": 0.48098159509202454,
+          "confusion_matrix": [
+            [
+              2331,
+              229
+            ],
+            [
+              423,
+              392
+            ]
+          ],
+          "dimensions": 5000,
+          "macro_f1": 0.7116331171247863,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7072004998678282,
+            "threshold": -0.5
+          }
+        },
+        "A_char/linear_svm": {
+          "average_precision": 0.6435065762691148,
+          "clickbait_f1": 0.5966057441253264,
+          "clickbait_precision": 0.6373779637377964,
+          "clickbait_recall": 0.5607361963190184,
+          "confusion_matrix": [
+            [
+              2300,
+              260
+            ],
+            [
+              358,
+              457
+            ]
+          ],
+          "dimensions": 30000,
+          "macro_f1": 0.7390847808399725,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7174216571158399,
+            "threshold": -0.25
+          }
+        },
+        "A_char/logistic_regression": {
+          "average_precision": 0.6444581362709876,
+          "clickbait_f1": 0.5747760165403171,
+          "clickbait_precision": 0.6556603773584906,
+          "clickbait_recall": 0.5116564417177915,
+          "confusion_matrix": [
+            [
+              2341,
+              219
+            ],
+            [
+              398,
+              417
+            ]
+          ],
+          "dimensions": 30000,
+          "macro_f1": 0.729169476471706,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7149672238378763,
+            "threshold": -0.5
+          }
+        },
+        "B/linear_svm": {
+          "average_precision": 0.5764450205975129,
+          "clickbait_f1": 0.541860465116279,
+          "clickbait_precision": 0.5149171270718232,
+          "clickbait_recall": 0.5717791411042945,
+          "confusion_matrix": [
+            [
+              2121,
+              439
+            ],
+            [
+              349,
+              466
+            ]
+          ],
+          "dimensions": 10000,
+          "macro_f1": 0.6926002126774238,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7072071146461688,
+            "threshold": -0.25
+          }
+        },
+        "B/logistic_regression": {
+          "average_precision": 0.5835060116898179,
+          "clickbait_f1": 0.5294117647058824,
+          "clickbait_precision": 0.5527369826435247,
+          "clickbait_recall": 0.5079754601226993,
+          "confusion_matrix": [
+            [
+              2225,
+              335
+            ],
+            [
+              401,
+              414
+            ]
+          ],
+          "dimensions": 10000,
+          "macro_f1": 0.6937456046822894,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.705590643219948,
+            "threshold": -0.5
+          }
+        },
+        "B_char/linear_svm": {
+          "average_precision": 0.609995625473604,
+          "clickbait_f1": 0.5839584535487594,
+          "clickbait_precision": 0.55119825708061,
+          "clickbait_recall": 0.6208588957055214,
+          "confusion_matrix": [
+            [
+              2148,
+              412
+            ],
+            [
+              309,
+              506
+            ]
+          ],
+          "dimensions": 35000,
+          "macro_f1": 0.7201235361225957,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7214761921113965,
+            "threshold": -0.25
+          }
+        },
+        "B_char/logistic_regression": {
+          "average_precision": 0.6175756305409265,
+          "clickbait_f1": 0.5701530612244898,
+          "clickbait_precision": 0.5936254980079682,
+          "clickbait_recall": 0.5484662576687117,
+          "confusion_matrix": [
+            [
+              2254,
+              306
+            ],
+            [
+              368,
+              447
+            ]
+          ],
+          "dimensions": 35000,
+          "macro_f1": 0.720043724745784,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7186860889781693,
+            "threshold": -0.5
+          }
+        },
+        "C/linear_svm": {
+          "average_precision": 0.6645391807260157,
+          "clickbait_f1": 0.6106666666666667,
+          "clickbait_precision": 0.6686131386861314,
+          "clickbait_recall": 0.561963190184049,
+          "confusion_matrix": [
+            [
+              2333,
+              227
+            ],
+            [
+              357,
+              458
+            ]
+          ],
+          "dimensions": 25000,
+          "macro_f1": 0.7497142857142858,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7436405212237309,
+            "threshold": -0.25
+          }
+        },
+        "C/logistic_regression": {
+          "average_precision": 0.6429554622268637,
+          "clickbait_f1": 0.5927367055771725,
+          "clickbait_precision": 0.6286107290233838,
+          "clickbait_recall": 0.5607361963190184,
+          "confusion_matrix": [
+            [
+              2290,
+              270
+            ],
+            [
+              358,
+              457
+            ]
+          ],
+          "dimensions": 25000,
+          "macro_f1": 0.7360764941096307,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.738066641230913,
+            "threshold": -0.5
+          }
+        },
+        "C_all_numeric/linear_svm": {
+          "average_precision": 0.6959831613692693,
+          "clickbait_f1": 0.6462668298653611,
+          "clickbait_precision": 0.6446886446886447,
+          "clickbait_recall": 0.6478527607361964,
+          "confusion_matrix": [
+            [
+              2269,
+              291
+            ],
+            [
+              287,
+              528
+            ]
+          ],
+          "dimensions": 25015,
+          "macro_f1": 0.766643970053869,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7660258504321704,
+            "threshold": -0.25
+          }
+        },
+        "C_all_numeric/logistic_regression": {
+          "average_precision": 0.6947111730022033,
+          "clickbait_f1": 0.6373486297004461,
+          "clickbait_precision": 0.6631299734748011,
+          "clickbait_recall": 0.6134969325153374,
+          "confusion_matrix": [
+            [
+              2306,
+              254
+            ],
+            [
+              315,
+              500
+            ]
+          ],
+          "dimensions": 25015,
+          "macro_f1": 0.7637621357342224,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7675879811797354,
+            "threshold": -0.5
+          }
+        },
+        "C_char/linear_svm": {
+          "average_precision": 0.6780314310067277,
+          "clickbait_f1": 0.633377135348226,
+          "clickbait_precision": 0.6817538896746818,
+          "clickbait_recall": 0.5914110429447853,
+          "confusion_matrix": [
+            [
+              2335,
+              225
+            ],
+            [
+              333,
+              482
+            ]
+          ],
+          "dimensions": 50000,
+          "macro_f1": 0.7633220795333326,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7486684838809169,
+            "threshold": -0.25
+          }
+        },
+        "C_char/logistic_regression": {
+          "average_precision": 0.6624897679405757,
+          "clickbait_f1": 0.602827763496144,
+          "clickbait_precision": 0.6329284750337382,
+          "clickbait_recall": 0.5754601226993865,
+          "confusion_matrix": [
+            [
+              2288,
+              272
+            ],
+            [
+              346,
+              469
+            ]
+          ],
+          "dimensions": 50000,
+          "macro_f1": 0.7419221605312833,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7424660919460809,
+            "threshold": -0.5
+          }
+        },
+        "C_cosine/linear_svm": {
+          "average_precision": 0.6801392829655113,
+          "clickbait_f1": 0.6440251572327044,
+          "clickbait_precision": 0.6606451612903226,
+          "clickbait_recall": 0.6282208588957056,
+          "confusion_matrix": [
+            [
+              2297,
+              263
+            ],
+            [
+              303,
+              512
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7671676173760421,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7564755715305846,
+            "threshold": -0.25
+          }
+        },
+        "C_cosine/logistic_regression": {
+          "average_precision": 0.6757132004974489,
+          "clickbait_f1": 0.6296538210320052,
+          "clickbait_precision": 0.6731843575418994,
+          "clickbait_recall": 0.5914110429447853,
+          "confusion_matrix": [
+            [
+              2326,
+              234
+            ],
+            [
+              333,
+              482
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.760506159414259,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.752226395164989,
+            "threshold": -0.5
+          }
+        },
+        "C_length/linear_svm": {
+          "average_precision": 0.6645712948467936,
+          "clickbait_f1": 0.6137424949966644,
+          "clickbait_precision": 0.672514619883041,
+          "clickbait_recall": 0.5644171779141104,
+          "confusion_matrix": [
+            [
+              2336,
+              224
+            ],
+            [
+              355,
+              460
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7517388917565688,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7436203262088315,
+            "threshold": -0.25
+          }
+        },
+        "C_length/logistic_regression": {
+          "average_precision": 0.6424600347127463,
+          "clickbait_f1": 0.5910563836681789,
+          "clickbait_precision": 0.6263736263736264,
+          "clickbait_recall": 0.5595092024539877,
+          "confusion_matrix": [
+            [
+              2288,
+              272
+            ],
+            [
+              359,
+              456
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7349366804071642,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7387833863072514,
+            "threshold": -0.5
+          }
+        },
+        "C_overlap/linear_svm": {
+          "average_precision": 0.6799796662099468,
+          "clickbait_f1": 0.6383526383526383,
+          "clickbait_precision": 0.6711772665764547,
+          "clickbait_recall": 0.6085889570552148,
+          "confusion_matrix": [
+            [
+              2317,
+              243
+            ],
+            [
+              319,
+              496
+            ]
+          ],
+          "dimensions": 25002,
+          "macro_f1": 0.7650962575904838,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7495180198439914,
+            "threshold": -0.25
+          }
+        },
+        "C_overlap/logistic_regression": {
+          "average_precision": 0.6553373339915874,
+          "clickbait_f1": 0.5954983922829582,
+          "clickbait_precision": 0.6256756756756757,
+          "clickbait_recall": 0.5680981595092025,
+          "confusion_matrix": [
+            [
+              2283,
+              277
+            ],
+            [
+              352,
+              463
+            ]
+          ],
+          "dimensions": 25002,
+          "macro_f1": 0.7372102163532211,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7444569590892901,
+            "threshold": -0.5
+          }
+        },
+        "C_relations/linear_svm": {
+          "average_precision": 0.6800773318205914,
+          "clickbait_f1": 0.63875,
+          "clickbait_precision": 0.6509554140127388,
+          "clickbait_recall": 0.6269938650306749,
+          "confusion_matrix": [
+            [
+              2286,
+              274
+            ],
+            [
+              304,
+              511
+            ]
+          ],
+          "dimensions": 25004,
+          "macro_f1": 0.7632584951456312,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7528318508515478,
+            "threshold": -0.25
+          }
+        },
+        "C_relations/logistic_regression": {
+          "average_precision": 0.6562951928367702,
+          "clickbait_f1": 0.5955555555555555,
+          "clickbait_precision": 0.6171052631578947,
+          "clickbait_recall": 0.5754601226993865,
+          "confusion_matrix": [
+            [
+              2269,
+              291
+            ],
+            [
+              346,
+              469
+            ]
+          ],
+          "dimensions": 25004,
+          "macro_f1": 0.7362318840579709,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7495729886706476,
+            "threshold": -0.5
+          }
+        },
+        "C_writing/linear_svm": {
+          "average_precision": 0.6838874582349493,
+          "clickbait_f1": 0.6480446927374302,
+          "clickbait_precision": 0.6557788944723618,
+          "clickbait_recall": 0.6404907975460122,
+          "confusion_matrix": [
+            [
+              2286,
+              274
+            ],
+            [
+              293,
+              522
+            ]
+          ],
+          "dimensions": 25007,
+          "macro_f1": 0.7688559715876293,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7670486284855356,
+            "threshold": -0.25
+          }
+        },
+        "C_writing/logistic_regression": {
+          "average_precision": 0.6824959425590262,
+          "clickbait_f1": 0.6361290322580645,
+          "clickbait_precision": 0.6707482993197279,
+          "clickbait_recall": 0.6049079754601226,
+          "confusion_matrix": [
+            [
+              2318,
+              242
+            ],
+            [
+              322,
+              493
+            ]
+          ],
+          "dimensions": 25007,
+          "macro_f1": 0.763833746898263,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7639942177739862,
+            "threshold": -0.5
+          }
+        }
+      },
+      "fingerprint_sha256": "6e95c24d6367707e2cb2f04491989b2e4bd2cb4cecfdaea2de4adc6a401bb4c9",
+      "fit_rows": 10131,
+      "fold": 1,
+      "held_rows": 3375
+    },
+    {
+      "cells": {
+        "A/linear_svm": {
+          "average_precision": 0.5912675152091305,
+          "clickbait_f1": 0.5445026178010471,
+          "clickbait_precision": 0.5834502103786816,
+          "clickbait_recall": 0.5104294478527608,
+          "confusion_matrix": [
+            [
+              2265,
+              297
+            ],
+            [
+              399,
+              416
+            ]
+          ],
+          "dimensions": 5000,
+          "macro_f1": 0.7056611826089048,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7189192225889528,
+            "threshold": -0.25
+          }
+        },
+        "A/logistic_regression": {
+          "average_precision": 0.5872188879815405,
+          "clickbait_f1": 0.5307532826537664,
+          "clickbait_precision": 0.6075949367088608,
+          "clickbait_recall": 0.47116564417177914,
+          "confusion_matrix": [
+            [
+              2314,
+              248
+            ],
+            [
+              431,
+              384
+            ]
+          ],
+          "dimensions": 5000,
+          "macro_f1": 0.7014045290223797,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7136371122522313,
+            "threshold": -0.5
+          }
+        },
+        "A_char/linear_svm": {
+          "average_precision": 0.6101388946854976,
+          "clickbait_f1": 0.5683269476372924,
+          "clickbait_precision": 0.59254327563249,
+          "clickbait_recall": 0.5460122699386503,
+          "confusion_matrix": [
+            [
+              2256,
+              306
+            ],
+            [
+              370,
+              445
+            ]
+          ],
+          "dimensions": 30000,
+          "macro_f1": 0.7190131268641358,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7284410952364312,
+            "threshold": -0.25
+          }
+        },
+        "A_char/logistic_regression": {
+          "average_precision": 0.6051978754678998,
+          "clickbait_f1": 0.5533650577838205,
+          "clickbait_precision": 0.6204268292682927,
+          "clickbait_recall": 0.49938650306748467,
+          "confusion_matrix": [
+            [
+              2313,
+              249
+            ],
+            [
+              408,
+              407
+            ]
+          ],
+          "dimensions": 30000,
+          "macro_f1": 0.7145019496755559,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7230502560917572,
+            "threshold": -0.5
+          }
+        },
+        "B/linear_svm": {
+          "average_precision": 0.5805411801042021,
+          "clickbait_f1": 0.5342372881355932,
+          "clickbait_precision": 0.5969696969696969,
+          "clickbait_recall": 0.4834355828220859,
+          "confusion_matrix": [
+            [
+              2296,
+              266
+            ],
+            [
+              421,
+              394
+            ]
+          ],
+          "dimensions": 10000,
+          "macro_f1": 0.7020495021848643,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.718418809402659,
+            "threshold": -0.25
+          }
+        },
+        "B/logistic_regression": {
+          "average_precision": 0.5655013157128823,
+          "clickbait_f1": 0.5307156428119063,
+          "clickbait_precision": 0.5484293193717278,
+          "clickbait_recall": 0.5141104294478528,
+          "confusion_matrix": [
+            [
+              2217,
+              345
+            ],
+            [
+              396,
+              419
+            ]
+          ],
+          "dimensions": 10000,
+          "macro_f1": 0.6937636185074024,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7077488375747509,
+            "threshold": -0.5
+          }
+        },
+        "B_char/linear_svm": {
+          "average_precision": 0.6061814184691742,
+          "clickbait_f1": 0.5647058823529412,
+          "clickbait_precision": 0.6041958041958042,
+          "clickbait_recall": 0.5300613496932516,
+          "confusion_matrix": [
+            [
+              2279,
+              283
+            ],
+            [
+              383,
+              432
+            ]
+          ],
+          "dimensions": 35000,
+          "macro_f1": 0.7186086839023511,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7296635838557929,
+            "threshold": -0.25
+          }
+        },
+        "B_char/logistic_regression": {
+          "average_precision": 0.5917083799039458,
+          "clickbait_f1": 0.558109833971903,
+          "clickbait_precision": 0.5818908122503329,
+          "clickbait_recall": 0.5361963190184049,
+          "confusion_matrix": [
+            [
+              2248,
+              314
+            ],
+            [
+              378,
+              437
+            ]
+          ],
+          "dimensions": 35000,
+          "macro_f1": 0.7123625499851804,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7223306145301241,
+            "threshold": -0.5
+          }
+        },
+        "C/linear_svm": {
+          "average_precision": 0.6540271453101372,
+          "clickbait_f1": 0.6026143790849673,
+          "clickbait_precision": 0.6447552447552447,
+          "clickbait_recall": 0.5656441717791411,
+          "confusion_matrix": [
+            [
+              2308,
+              254
+            ],
+            [
+              354,
+              461
+            ]
+          ],
+          "dimensions": 25000,
+          "macro_f1": 0.7431142339528971,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.744615468021653,
+            "threshold": -0.25
+          }
+        },
+        "C/logistic_regression": {
+          "average_precision": 0.6477179714443595,
+          "clickbait_f1": 0.5802469135802469,
+          "clickbait_precision": 0.6578538102643857,
+          "clickbait_recall": 0.5190184049079755,
+          "confusion_matrix": [
+            [
+              2342,
+              220
+            ],
+            [
+              392,
+              423
+            ]
+          ],
+          "dimensions": 25000,
+          "macro_f1": 0.7323440005967701,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7407879274808981,
+            "threshold": -0.5
+          }
+        },
+        "C_all_numeric/linear_svm": {
+          "average_precision": 0.6980060282875172,
+          "clickbait_f1": 0.6451612903225806,
+          "clickbait_precision": 0.6400966183574879,
+          "clickbait_recall": 0.6503067484662577,
+          "confusion_matrix": [
+            [
+              2264,
+              298
+            ],
+            [
+              285,
+              530
+            ]
+          ],
+          "dimensions": 25015,
+          "macro_f1": 0.765546796599365,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.767026647933792,
+            "threshold": -0.25
+          }
+        },
+        "C_all_numeric/logistic_regression": {
+          "average_precision": 0.6953906643410405,
+          "clickbait_f1": 0.6333333333333333,
+          "clickbait_precision": 0.6630872483221476,
+          "clickbait_recall": 0.6061349693251534,
+          "confusion_matrix": [
+            [
+              2311,
+              251
+            ],
+            [
+              321,
+              494
+            ]
+          ],
+          "dimensions": 25015,
+          "macro_f1": 0.7616031318187653,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7651986560421458,
+            "threshold": -0.5
+          }
+        },
+        "C_char/linear_svm": {
+          "average_precision": 0.6645724808361035,
+          "clickbait_f1": 0.6182519280205655,
+          "clickbait_precision": 0.6491228070175439,
+          "clickbait_recall": 0.5901840490797546,
+          "confusion_matrix": [
+            [
+              2302,
+              260
+            ],
+            [
+              334,
+              481
+            ]
+          ],
+          "dimensions": 50000,
+          "macro_f1": 0.7519886034870046,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7487047344829576,
+            "threshold": -0.25
+          }
+        },
+        "C_char/logistic_regression": {
+          "average_precision": 0.6585953805160982,
+          "clickbait_f1": 0.5985205110961668,
+          "clickbait_precision": 0.6622023809523809,
+          "clickbait_recall": 0.5460122699386503,
+          "confusion_matrix": [
+            [
+              2335,
+              227
+            ],
+            [
+              370,
+              445
+            ]
+          ],
+          "dimensions": 50000,
+          "macro_f1": 0.7425866272967069,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7466333336634431,
+            "threshold": -0.5
+          }
+        },
+        "C_cosine/linear_svm": {
+          "average_precision": 0.6690825255114301,
+          "clickbait_f1": 0.6221374045801527,
+          "clickbait_precision": 0.6459709379128138,
+          "clickbait_recall": 0.6,
+          "confusion_matrix": [
+            [
+              2294,
+              268
+            ],
+            [
+              326,
+              489
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7537549238261627,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7580709960985937,
+            "threshold": -0.25
+          }
+        },
+        "C_cosine/logistic_regression": {
+          "average_precision": 0.6619878402572945,
+          "clickbait_f1": 0.6033222591362126,
+          "clickbait_precision": 0.6579710144927536,
+          "clickbait_recall": 0.5570552147239264,
+          "confusion_matrix": [
+            [
+              2326,
+              236
+            ],
+            [
+              361,
+              454
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7447931547157535,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7560860037718636,
+            "threshold": -0.5
+          }
+        },
+        "C_length/linear_svm": {
+          "average_precision": 0.6551612931124862,
+          "clickbait_f1": 0.6065359477124183,
+          "clickbait_precision": 0.6489510489510489,
+          "clickbait_recall": 0.5693251533742332,
+          "confusion_matrix": [
+            [
+              2311,
+              251
+            ],
+            [
+              351,
+              464
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7456492908546777,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7436999020155725,
+            "threshold": -0.25
+          }
+        },
+        "C_length/logistic_regression": {
+          "average_precision": 0.648660599753104,
+          "clickbait_f1": 0.5817438692098093,
+          "clickbait_precision": 0.6539050535987749,
+          "clickbait_recall": 0.5239263803680981,
+          "confusion_matrix": [
+            [
+              2336,
+              226
+            ],
+            [
+              388,
+              427
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7327939928720253,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.740550553734848,
+            "threshold": -0.5
+          }
+        },
+        "C_overlap/linear_svm": {
+          "average_precision": 0.6687037866323786,
+          "clickbait_f1": 0.6081946222791293,
+          "clickbait_precision": 0.6358768406961178,
+          "clickbait_recall": 0.5828220858895705,
+          "confusion_matrix": [
+            [
+              2290,
+              272
+            ],
+            [
+              340,
+              475
+            ]
+          ],
+          "dimensions": 25002,
+          "macro_f1": 0.7451604852535862,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7549763961042562,
+            "threshold": -0.25
+          }
+        },
+        "C_overlap/logistic_regression": {
+          "average_precision": 0.6628458387454257,
+          "clickbait_f1": 0.5872053872053872,
+          "clickbait_precision": 0.6507462686567164,
+          "clickbait_recall": 0.5349693251533743,
+          "confusion_matrix": [
+            [
+              2328,
+              234
+            ],
+            [
+              379,
+              436
+            ]
+          ],
+          "dimensions": 25002,
+          "macro_f1": 0.7354322627809058,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7545445196727675,
+            "threshold": -0.5
+          }
+        },
+        "C_relations/linear_svm": {
+          "average_precision": 0.6713229317252837,
+          "clickbait_f1": 0.6223067173637515,
+          "clickbait_precision": 0.6435124508519003,
+          "clickbait_recall": 0.6024539877300613,
+          "confusion_matrix": [
+            [
+              2290,
+              272
+            ],
+            [
+              324,
+              491
+            ]
+          ],
+          "dimensions": 25004,
+          "macro_f1": 0.7535799429168062,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7579205718451979,
+            "threshold": -0.25
+          }
+        },
+        "C_relations/logistic_regression": {
+          "average_precision": 0.6654451162032787,
+          "clickbait_f1": 0.5940199335548173,
+          "clickbait_precision": 0.6478260869565218,
+          "clickbait_recall": 0.5484662576687117,
+          "confusion_matrix": [
+            [
+              2319,
+              243
+            ],
+            [
+              368,
+              447
+            ]
+          ],
+          "dimensions": 25004,
+          "macro_f1": 0.7388084045750845,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7527944067121188,
+            "threshold": -0.5
+          }
+        },
+        "C_writing/linear_svm": {
+          "average_precision": 0.6896951712353714,
+          "clickbait_f1": 0.6404425322679779,
+          "clickbait_precision": 0.6416256157635468,
+          "clickbait_recall": 0.6392638036809816,
+          "confusion_matrix": [
+            [
+              2271,
+              291
+            ],
+            [
+              294,
+              521
+            ]
+          ],
+          "dimensions": 25007,
+          "macro_f1": 0.7631703591708525,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7669271454525637,
+            "threshold": -0.25
+          }
+        },
+        "C_writing/logistic_regression": {
+          "average_precision": 0.6858507798742622,
+          "clickbait_f1": 0.6312378483473753,
+          "clickbait_precision": 0.6689560439560439,
+          "clickbait_recall": 0.5975460122699386,
+          "confusion_matrix": [
+            [
+              2321,
+              241
+            ],
+            [
+              328,
+              487
+            ]
+          ],
+          "dimensions": 25007,
+          "macro_f1": 0.7610228773496616,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7628100192358351,
+            "threshold": -0.5
+          }
+        }
+      },
+      "fingerprint_sha256": "6e95c24d6367707e2cb2f04491989b2e4bd2cb4cecfdaea2de4adc6a401bb4c9",
+      "fit_rows": 10129,
+      "fold": 2,
+      "held_rows": 3377
+    },
+    {
+      "cells": {
+        "A/linear_svm": {
+          "average_precision": 0.6067572629697762,
+          "clickbait_f1": 0.5498687664041995,
+          "clickbait_precision": 0.5909732016925247,
+          "clickbait_recall": 0.5141104294478528,
+          "confusion_matrix": [
+            [
+              2272,
+              290
+            ],
+            [
+              396,
+              419
+            ]
+          ],
+          "dimensions": 5000,
+          "macro_f1": 0.7093512092059238,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7167636542740755,
+            "threshold": -0.25
+          }
+        },
+        "A/logistic_regression": {
+          "average_precision": 0.6042970058830596,
+          "clickbait_f1": 0.5415512465373962,
+          "clickbait_precision": 0.6216216216216216,
+          "clickbait_recall": 0.47975460122699387,
+          "confusion_matrix": [
+            [
+              2324,
+              238
+            ],
+            [
+              424,
+              391
+            ]
+          ],
+          "dimensions": 5000,
+          "macro_f1": 0.7084404066961933,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7101358516333058,
+            "threshold": -0.5
+          }
+        },
+        "A_char/linear_svm": {
+          "average_precision": 0.6228874900145295,
+          "clickbait_f1": 0.5804375804375804,
+          "clickbait_precision": 0.6102841677943166,
+          "clickbait_recall": 0.5533742331288344,
+          "confusion_matrix": [
+            [
+              2274,
+              288
+            ],
+            [
+              364,
+              451
+            ]
+          ],
+          "dimensions": 30000,
+          "macro_f1": 0.7275264825264824,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7260254140174011,
+            "threshold": -0.25
+          }
+        },
+        "A_char/logistic_regression": {
+          "average_precision": 0.5960330181733017,
+          "clickbait_f1": 0.5618686868686869,
+          "clickbait_precision": 0.5786736020806242,
+          "clickbait_recall": 0.5460122699386503,
+          "confusion_matrix": [
+            [
+              2238,
+              324
+            ],
+            [
+              370,
+              445
+            ]
+          ],
+          "dimensions": 30000,
+          "macro_f1": 0.7138163550397593,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7199248235486876,
+            "threshold": -0.5
+          }
+        },
+        "B/linear_svm": {
+          "average_precision": 0.6124138776728478,
+          "clickbait_f1": 0.5582010582010583,
+          "clickbait_precision": 0.6054519368723099,
+          "clickbait_recall": 0.5177914110429448,
+          "confusion_matrix": [
+            [
+              2287,
+              275
+            ],
+            [
+              393,
+              422
+            ]
+          ],
+          "dimensions": 10000,
+          "macro_f1": 0.7153843902222383,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7097658569692564,
+            "threshold": -0.25
+          }
+        },
+        "B/logistic_regression": {
+          "average_precision": 0.6097145870908334,
+          "clickbait_f1": 0.5449477351916376,
+          "clickbait_precision": 0.6306451612903226,
+          "clickbait_recall": 0.47975460122699387,
+          "confusion_matrix": [
+            [
+              2333,
+              229
+            ],
+            [
+              424,
+              391
+            ]
+          ],
+          "dimensions": 10000,
+          "macro_f1": 0.711090148851694,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.701346905994703,
+            "threshold": -0.5
+          }
+        },
+        "B_char/linear_svm": {
+          "average_precision": 0.6324348505894628,
+          "clickbait_f1": 0.5788787483702738,
+          "clickbait_precision": 0.6175243393602226,
+          "clickbait_recall": 0.5447852760736196,
+          "confusion_matrix": [
+            [
+              2287,
+              275
+            ],
+            [
+              371,
+              444
+            ]
+          ],
+          "dimensions": 35000,
+          "macro_f1": 0.7275619795491215,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7224884239168466,
+            "threshold": -0.25
+          }
+        },
+        "B_char/logistic_regression": {
+          "average_precision": 0.6097723199413496,
+          "clickbait_f1": 0.5703324808184144,
+          "clickbait_precision": 0.595460614152203,
+          "clickbait_recall": 0.5472392638036809,
+          "confusion_matrix": [
+            [
+              2259,
+              303
+            ],
+            [
+              369,
+              446
+            ]
+          ],
+          "dimensions": 35000,
+          "macro_f1": 0.7204263560161436,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7180487396995435,
+            "threshold": -0.5
+          }
+        },
+        "C/linear_svm": {
+          "average_precision": 0.6701780527014009,
+          "clickbait_f1": 0.6007802340702211,
+          "clickbait_precision": 0.6390041493775933,
+          "clickbait_recall": 0.5668711656441717,
+          "confusion_matrix": [
+            [
+              2301,
+              261
+            ],
+            [
+              353,
+              462
+            ]
+          ],
+          "dimensions": 25000,
+          "macro_f1": 0.7415327550719204,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7447673656887345,
+            "threshold": -0.25
+          }
+        },
+        "C/logistic_regression": {
+          "average_precision": 0.6443611302843366,
+          "clickbait_f1": 0.5895140664961637,
+          "clickbait_precision": 0.6154873164218959,
+          "clickbait_recall": 0.5656441717791411,
+          "confusion_matrix": [
+            [
+              2274,
+              288
+            ],
+            [
+              354,
+              461
+            ]
+          ],
+          "dimensions": 25000,
+          "macro_f1": 0.7329073222654229,
+          "selected": {
+            "C": 10.0,
+            "inner_mean_macro_f1": 0.7398560496930578,
+            "threshold": -0.5
+          }
+        },
+        "C_all_numeric/linear_svm": {
+          "average_precision": 0.7043921440080924,
+          "clickbait_f1": 0.6487804878048781,
+          "clickbait_precision": 0.6448484848484849,
+          "clickbait_recall": 0.652760736196319,
+          "confusion_matrix": [
+            [
+              2269,
+              293
+            ],
+            [
+              283,
+              532
+            ]
+          ],
+          "dimensions": 25015,
+          "macro_f1": 0.7680742485954386,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7644024466673649,
+            "threshold": -0.25
+          }
+        },
+        "C_all_numeric/logistic_regression": {
+          "average_precision": 0.702516774684155,
+          "clickbait_f1": 0.6470588235294118,
+          "clickbait_precision": 0.6755674232309746,
+          "clickbait_recall": 0.6208588957055214,
+          "confusion_matrix": [
+            [
+              2319,
+              243
+            ],
+            [
+              309,
+              506
+            ]
+          ],
+          "dimensions": 25015,
+          "macro_f1": 0.7703502210132609,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7593517432634215,
+            "threshold": -0.5
+          }
+        },
+        "C_char/linear_svm": {
+          "average_precision": 0.6802417878715912,
+          "clickbait_f1": 0.609254498714653,
+          "clickbait_precision": 0.6396761133603239,
+          "clickbait_recall": 0.5815950920245399,
+          "confusion_matrix": [
+            [
+              2295,
+              267
+            ],
+            [
+              341,
+              474
+            ]
+          ],
+          "dimensions": 50000,
+          "macro_f1": 0.7461432170372033,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7511990467553092,
+            "threshold": -0.25
+          }
+        },
+        "C_char/logistic_regression": {
+          "average_precision": 0.6766396971301496,
+          "clickbait_f1": 0.5963734049697784,
+          "clickbait_precision": 0.658753709198813,
+          "clickbait_recall": 0.5447852760736196,
+          "confusion_matrix": [
+            [
+              2332,
+              230
+            ],
+            [
+              371,
+              444
+            ]
+          ],
+          "dimensions": 50000,
+          "macro_f1": 0.7411116787431988,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7447189971783779,
+            "threshold": -0.5
+          }
+        },
+        "C_cosine/linear_svm": {
+          "average_precision": 0.6817827227179962,
+          "clickbait_f1": 0.6164469554300063,
+          "clickbait_precision": 0.6311053984575835,
+          "clickbait_recall": 0.6024539877300613,
+          "confusion_matrix": [
+            [
+              2275,
+              287
+            ],
+            [
+              324,
+              491
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7490295230550534,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7547636835766022,
+            "threshold": -0.25
+          }
+        },
+        "C_cosine/logistic_regression": {
+          "average_precision": 0.6770098534378948,
+          "clickbait_f1": 0.6105263157894737,
+          "clickbait_precision": 0.6581560283687943,
+          "clickbait_recall": 0.5693251533742332,
+          "confusion_matrix": [
+            [
+              2321,
+              241
+            ],
+            [
+              351,
+              464
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7487098525833116,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7528620823365769,
+            "threshold": -0.5
+          }
+        },
+        "C_length/linear_svm": {
+          "average_precision": 0.6710689742372649,
+          "clickbait_f1": 0.599479843953186,
+          "clickbait_precision": 0.6376210235131397,
+          "clickbait_recall": 0.5656441717791411,
+          "confusion_matrix": [
+            [
+              2300,
+              262
+            ],
+            [
+              354,
+              461
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7406908422219918,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7466059214297044,
+            "threshold": -0.25
+          }
+        },
+        "C_length/logistic_regression": {
+          "average_precision": 0.6677966121299866,
+          "clickbait_f1": 0.5926430517711172,
+          "clickbait_precision": 0.666156202143951,
+          "clickbait_recall": 0.5337423312883436,
+          "confusion_matrix": [
+            [
+              2344,
+              218
+            ],
+            [
+              380,
+              435
+            ]
+          ],
+          "dimensions": 25001,
+          "macro_f1": 0.7397570158590736,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7392851566016105,
+            "threshold": -0.5
+          }
+        },
+        "C_overlap/linear_svm": {
+          "average_precision": 0.6796859092752334,
+          "clickbait_f1": 0.6246016571064372,
+          "clickbait_precision": 0.649867374005305,
+          "clickbait_recall": 0.6012269938650306,
+          "confusion_matrix": [
+            [
+              2298,
+              264
+            ],
+            [
+              325,
+              490
+            ]
+          ],
+          "dimensions": 25002,
+          "macro_f1": 0.7555023714654655,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.751641552316518,
+            "threshold": -0.25
+          }
+        },
+        "C_overlap/logistic_regression": {
+          "average_precision": 0.6756528376449291,
+          "clickbait_f1": 0.6217478318879253,
+          "clickbait_precision": 0.6812865497076024,
+          "clickbait_recall": 0.5717791411042945,
+          "confusion_matrix": [
+            [
+              2344,
+              218
+            ],
+            [
+              349,
+              466
+            ]
+          ],
+          "dimensions": 25002,
+          "macro_f1": 0.7569252955824022,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7450529571183991,
+            "threshold": -0.5
+          }
+        },
+        "C_relations/linear_svm": {
+          "average_precision": 0.6832612604581118,
+          "clickbait_f1": 0.6278195488721805,
+          "clickbait_precision": 0.6414852752880922,
+          "clickbait_recall": 0.6147239263803681,
+          "confusion_matrix": [
+            [
+              2282,
+              280
+            ],
+            [
+              314,
+              501
+            ]
+          ],
+          "dimensions": 25004,
+          "macro_f1": 0.7563293168944074,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7568123901089935,
+            "threshold": -0.25
+          }
+        },
+        "C_relations/logistic_regression": {
+          "average_precision": 0.6795124323614768,
+          "clickbait_f1": 0.6178010471204188,
+          "clickbait_precision": 0.6619915848527349,
+          "clickbait_recall": 0.5791411042944785,
+          "confusion_matrix": [
+            [
+              2321,
+              241
+            ],
+            [
+              343,
+              472
+            ]
+          ],
+          "dimensions": 25004,
+          "macro_f1": 0.7530260497752879,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7488131236769423,
+            "threshold": -0.5
+          }
+        },
+        "C_writing/linear_svm": {
+          "average_precision": 0.6997029983322572,
+          "clickbait_f1": 0.6506765067650676,
+          "clickbait_precision": 0.6522811344019729,
+          "clickbait_recall": 0.649079754601227,
+          "confusion_matrix": [
+            [
+              2280,
+              282
+            ],
+            [
+              286,
+              529
+            ]
+          ],
+          "dimensions": 25007,
+          "macro_f1": 0.7699560380939223,
+          "selected": {
+            "C": 0.1,
+            "inner_mean_macro_f1": 0.7607451195747977,
+            "threshold": -0.25
+          }
+        },
+        "C_writing/logistic_regression": {
+          "average_precision": 0.6981641339252668,
+          "clickbait_f1": 0.6452028332260141,
+          "clickbait_precision": 0.6788617886178862,
+          "clickbait_recall": 0.6147239263803681,
+          "confusion_matrix": [
+            [
+              2325,
+              237
+            ],
+            [
+              314,
+              501
+            ]
+          ],
+          "dimensions": 25007,
+          "macro_f1": 0.769630834032734,
+          "selected": {
+            "C": 1.0,
+            "inner_mean_macro_f1": 0.7580891960008828,
+            "threshold": -0.5
+          }
+        }
+      },
+      "fingerprint_sha256": "6e95c24d6367707e2cb2f04491989b2e4bd2cb4cecfdaea2de4adc6a401bb4c9",
+      "fit_rows": 10129,
+      "fold": 3,
+      "held_rows": 3377
+    }
+  ],
+  "provenance": {
+    "C_values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "executable": "C:\\Users\\spide\\.codex\\worktrees\\pr3-readme-conflict\\clickbait detection\\data\\runtime\\python311\\python.exe",
+      "joblib": "1.6.0",
+      "numpy": "2.4.6",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "runtime_archive_sha256": "009d6bf7e3b2ddca3d784fa09f90fe54336d5b60f0e0f305c37f400bf83cfd3b",
+      "scipy": "1.17.1",
+      "sklearn": "1.9.1"
+    },
+    "inputs_sha256": {
+      "records.jsonl": "32565c7f5fbb19c8fe6b43e6aa93bb0087eb95f1cb02db5fada8bbf5b68ed8e8",
+      "split_manifest.jsonl": "bc2beac9643deaed65a9a775f6ab4734fc5136ad7162df7f549c4f7debe212cd"
+    },
+    "protocol_sha256": "d68788447c06867592dcfed170b55ed9d93c9dd43d7e8ef38229b57e0ae07436",
+    "script_sha256": "7babe5d901de4f4285d97c156229d93ff392f756f6253fd21631354d21fadfef",
+    "seed": 20261204,
+    "settings": {
+      "limits": [
+        5000,
+        5000,
+        15000
+      ],
+      "ngram": [
+        1,
+        2
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thresholds": [
+      0.0,
+      -0.25,
+      0.25,
+      -0.5,
+      0.5
+    ],
+    "variants": {
+      "A": [
+        "A",
+        [],
+        false
+      ],
+      "A_char": [
+        "A",
+        [],
+        true
+      ],
+      "B": [
+        "B",
+        [],
+        false
+      ],
+      "B_char": [
+        "B",
+        [],
+        true
+      ],
+      "C": [
+        "C",
+        [],
+        false
+      ],
+      "C_all_numeric": [
+        "C",
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        false
+      ],
+      "C_char": [
+        "C",
+        [],
+        true
+      ],
+      "C_cosine": [
+        "C",
+        [
+          11
+        ],
+        false
+      ],
+      "C_length": [
+        "C",
+        [
+          14
+        ],
+        false
+      ],
+      "C_overlap": [
+        "C",
+        [
+          12,
+          13
+        ],
+        false
+      ],
+      "C_relations": [
+        "C",
+        [
+          11,
+          12,
+          13,
+          14
+        ],
+        false
+      ],
+      "C_writing": [
+        "C",
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        false
+      ]
+    }
+  },
+  "scope": "training-only exploratory nested CV; word configuration previously selected",
+  "summary": {
+    "A/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6423833657158126,
+            0.6234573362363052,
+            0.5912675152091305,
+            0.6067572629697762
+          ],
+          "mean": 0.615966370032756,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.02197584520996709
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6018396846254928,
+            0.57180675049636,
+            0.5445026178010471,
+            0.5498687664041995
+          ],
+          "mean": 0.5670044548317748,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.026054556646106994
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6478076379066479,
+            0.6206896551724138,
+            0.5834502103786816,
+            0.5909732016925247
+          ],
+          "mean": 0.610730176287567,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.029487081719012827
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.561963190184049,
+            0.5300613496932516,
+            0.5104294478527608,
+            0.5141104294478528
+          ],
+          "mean": 0.5291411042944786,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.023481790440496454
+        },
+        "macro_f1": {
+          "folds": [
+            0.7430069982760491,
+            0.7241549499761815,
+            0.7056611826089048,
+            0.7093512092059238
+          ],
+          "mean": 0.7205435850167647,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.0169745109880282
+        }
+      },
+      "reference": "A",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7120218618014293,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7105638865774587,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7189192225889528,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7167636542740755,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "A/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6059164955435233,
+            0.6241870756582774,
+            0.5872188879815405,
+            0.6042970058830596
+          ],
+          "mean": 0.6054048662666002,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.015110595785340948
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.5853658536585366,
+            0.5459610027855153,
+            0.5307532826537664,
+            0.5415512465373962
+          ],
+          "mean": 0.5509078464088035,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.02384378274495189
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.5818181818181818,
+            0.6312399355877617,
+            0.6075949367088608,
+            0.6216216216216216
+          ],
+          "mean": 0.6105686689341064,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.0214856744594267
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.588957055214724,
+            0.48098159509202454,
+            0.47116564417177914,
+            0.47975460122699387
+          ],
+          "mean": 0.5052147239263803,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.05599875076794776
+        },
+        "macro_f1": {
+          "folds": [
+            0.7261987657029484,
+            0.7116331171247863,
+            0.7014045290223797,
+            0.7084404066961933
+          ],
+          "mean": 0.711919204636577,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.010434688123345214
+        }
+      },
+      "reference": "A",
+      "selected": [
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7061432701505073,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7072004998678282,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7136371122522313,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7101358516333058,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "A_char/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6588988258990285,
+            0.6435065762691148,
+            0.6101388946854976,
+            0.6228874900145295
+          ],
+          "mean": 0.6338579467170425,
+          "mean_delta": 0.01789157668428651,
+          "paired_deltas": [
+            0.016515460183215924,
+            0.020049240032809612,
+            0.01887137947636719,
+            0.01613022704475331
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.021626265142004112
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6213592233009708,
+            0.5966057441253264,
+            0.5683269476372924,
+            0.5804375804375804
+          ],
+          "mean": 0.5916823738752925,
+          "mean_delta": 0.024677919043517682,
+          "paired_deltas": [
+            0.019519538675478065,
+            0.024798993628966426,
+            0.023824329836245273,
+            0.030568814033380964
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.022926522346173497
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6575342465753424,
+            0.6373779637377964,
+            0.59254327563249,
+            0.6102841677943166
+          ],
+          "mean": 0.6244349134349864,
+          "mean_delta": 0.013704737147419377,
+          "paired_deltas": [
+            0.00972660866869457,
+            0.016688308565382615,
+            0.009093065253808374,
+            0.01931096610179195
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.028754179808565195
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.588957055214724,
+            0.5607361963190184,
+            0.5460122699386503,
+            0.5533742331288344
+          ],
+          "mean": 0.5622699386503067,
+          "mean_delta": 0.033128834355828196,
+          "paired_deltas": [
+            0.026993865030674913,
+            0.030674846625766805,
+            0.035582822085889476,
+            0.03926380368098159
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.0187794206932687
+        },
+        "macro_f1": {
+          "folds": [
+            0.7545267992104777,
+            0.7390847808399725,
+            0.7190131268641358,
+            0.7275264825264824
+          ],
+          "mean": 0.7350377973602672,
+          "mean_delta": 0.014494212343502344,
+          "paired_deltas": [
+            0.011519800934428615,
+            0.014929830863791071,
+            0.013351944255231007,
+            0.018175273320558682
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.015377572234094007
+        }
+      },
+      "reference": "A",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7205690993772708,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7174216571158399,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7284410952364312,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7260254140174011,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "A_char/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6341263794683191,
+            0.6444581362709876,
+            0.6051978754678998,
+            0.5960330181733017
+          ],
+          "mean": 0.6199538523451271,
+          "mean_delta": 0.014548986078526838,
+          "paired_deltas": [
+            0.02820988392479573,
+            0.020271060612710223,
+            0.017978987486359288,
+            -0.008263987709757892
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.02303088952439045
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.5930087390761548,
+            0.5747760165403171,
+            0.5533650577838205,
+            0.5618686868686869
+          ],
+          "mean": 0.5707546250672448,
+          "mean_delta": 0.0198467786584412,
+          "paired_deltas": [
+            0.0076428854176182615,
+            0.028815013754801777,
+            0.02261177513005408,
+            0.02031744033129068
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.01725083696205873
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6035578144853876,
+            0.6556603773584906,
+            0.6204268292682927,
+            0.5786736020806242
+          ],
+          "mean": 0.6145796557981988,
+          "mean_delta": 0.00401098686409232,
+          "paired_deltas": [
+            0.0217396326672058,
+            0.024420441770728885,
+            0.012831892559431957,
+            -0.04294801954099736
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.03231377828418158
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.5828220858895705,
+            0.5116564417177915,
+            0.49938650306748467,
+            0.5460122699386503
+          ],
+          "mean": 0.5349693251533743,
+          "mean_delta": 0.029754601226993846,
+          "paired_deltas": [
+            -0.00613496932515345,
+            0.030674846625766916,
+            0.028220858895705525,
+            0.06625766871165639
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.037512047403838344
+        },
+        "macro_f1": {
+          "folds": [
+            0.7332279720225494,
+            0.729169476471706,
+            0.7145019496755559,
+            0.7138163550397593
+          ],
+          "mean": 0.7226789383023927,
+          "mean_delta": 0.01075973366581573,
+          "paired_deltas": [
+            0.007029206319601022,
+            0.017536359346919772,
+            0.013097420653176206,
+            0.005375948343565917
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.009980275935511424
+        }
+      },
+      "reference": "A",
+      "selected": [
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7214793102026998,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7149672238378763,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7230502560917572,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7199248235486876,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "B/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6366228204242723,
+            0.5764450205975129,
+            0.5805411801042021,
+            0.6124138776728478
+          ],
+          "mean": 0.6015057246997088,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.02840040629761229
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.5803040317250495,
+            0.541860465116279,
+            0.5342372881355932,
+            0.5582010582010583
+          ],
+          "mean": 0.553650710794495,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.020387872625929716
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6289398280802292,
+            0.5149171270718232,
+            0.5969696969696969,
+            0.6054519368723099
+          ],
+          "mean": 0.5865696472485149,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.04964546896754798
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.5386503067484663,
+            0.5717791411042945,
+            0.4834355828220859,
+            0.5177914110429448
+          ],
+          "mean": 0.5279141104294479,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.03705948051666003
+        },
+        "macro_f1": {
+          "folds": [
+            0.7295719738858027,
+            0.6926002126774238,
+            0.7020495021848643,
+            0.7153843902222383
+          ],
+          "mean": 0.7099015197425823,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.01610360250365156
+        }
+      },
+      "reference": "B",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7050959665137492,
+          "threshold": -0.25
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7072071146461688,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.718418809402659,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7097658569692564,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "B/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6059209326654335,
+            0.5835060116898179,
+            0.5655013157128823,
+            0.6097145870908334
+          ],
+          "mean": 0.5911607117897417,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.02064872433215982
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.5781151170145478,
+            0.5294117647058824,
+            0.5307156428119063,
+            0.5449477351916376
+          ],
+          "mean": 0.5457975649309934,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.022664989205693438
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.5966057441253264,
+            0.5527369826435247,
+            0.5484293193717278,
+            0.6306451612903226
+          ],
+          "mean": 0.5821043018577254,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.03899978951035817
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.5607361963190184,
+            0.5079754601226993,
+            0.5141104294478528,
+            0.47975460122699387
+          ],
+          "mean": 0.5156441717791411,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.03357833356759921
+        },
+        "macro_f1": {
+          "folds": [
+            0.7245881983680896,
+            0.6937456046822894,
+            0.6937636185074024,
+            0.711090148851694
+          ],
+          "mean": 0.7057968926023689,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.014957327747953213
+        }
+      },
+      "reference": "B",
+      "selected": [
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7016415592410826,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.705590643219948,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7077488375747509,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.701346905994703,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "B_char/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6579248546919562,
+            0.609995625473604,
+            0.6061814184691742,
+            0.6324348505894628
+          ],
+          "mean": 0.6266341873060493,
+          "mean_delta": 0.025128462606340496,
+          "paired_deltas": [
+            0.021302034267683845,
+            0.03355060487609107,
+            0.02564023836497209,
+            0.020020972916614976
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.02386008558890596
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6145900581020013,
+            0.5839584535487594,
+            0.5647058823529412,
+            0.5788787483702738
+          ],
+          "mean": 0.5855332855934938,
+          "mean_delta": 0.03188257479899889,
+          "paired_deltas": [
+            0.03428602637695177,
+            0.04209798843248036,
+            0.030468594217347933,
+            0.0206776901692155
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.02101459584812488
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6485013623978202,
+            0.55119825708061,
+            0.6041958041958042,
+            0.6175243393602226
+          ],
+          "mean": 0.6053549407586143,
+          "mean_delta": 0.018785293510099416,
+          "paired_deltas": [
+            0.019561534317591,
+            0.036281130008786744,
+            0.007226107226107281,
+            0.012072402487912637
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.040595557832368886
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.5840490797546012,
+            0.6208588957055214,
+            0.5300613496932516,
+            0.5447852760736196
+          ],
+          "mean": 0.5699386503067485,
+          "mean_delta": 0.04202453987730059,
+          "paired_deltas": [
+            0.04539877300613493,
+            0.04907975460122693,
+            0.04662576687116571,
+            0.026993865030674802
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.04088547806660746
+        },
+        "macro_f1": {
+          "folds": [
+            0.7499463258809718,
+            0.7201235361225957,
+            0.7186086839023511,
+            0.7275619795491215
+          ],
+          "mean": 0.72906013136376,
+          "mean_delta": 0.01915861162117774,
+          "paired_deltas": [
+            0.020374351995169016,
+            0.027523323445171943,
+            0.016559181717486826,
+            0.012177589326883176
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.014463437452342853
+        }
+      },
+      "reference": "B",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7183613327380739,
+          "threshold": -0.25
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7214761921113965,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7296635838557929,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7224884239168466,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "B_char/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.633770025705656,
+            0.6175756305409265,
+            0.5917083799039458,
+            0.6097723199413496
+          ],
+          "mean": 0.6132065890229694,
+          "mean_delta": 0.022045877233227706,
+          "paired_deltas": [
+            0.02784909304022254,
+            0.034069618851108596,
+            0.026207064191063445,
+            5.773285051624555e-05
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.017472937660267033
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6060606060606061,
+            0.5701530612244898,
+            0.558109833971903,
+            0.5703324808184144
+          ],
+          "mean": 0.5761639955188533,
+          "mean_delta": 0.03036643058785979,
+          "paired_deltas": [
+            0.027945489046058314,
+            0.04074129651860747,
+            0.02739419115999664,
+            0.025384745626776728
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.02073562124976578
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6241872561768531,
+            0.5936254980079682,
+            0.5818908122503329,
+            0.595460614152203
+          ],
+          "mean": 0.5987910451468392,
+          "mean_delta": 0.01668674328911393,
+          "paired_deltas": [
+            0.027581512051526702,
+            0.04088851536444349,
+            0.033461492878605115,
+            -0.03518454713811958
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.01796626518869078
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.588957055214724,
+            0.5484662576687117,
+            0.5361963190184049,
+            0.5472392638036809
+          ],
+          "mean": 0.5552147239263804,
+          "mean_delta": 0.039570552147239285,
+          "paired_deltas": [
+            0.02822085889570558,
+            0.04049079754601237,
+            0.02208588957055213,
+            0.06748466257668706
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.02316170983193093
+        },
+        "macro_f1": {
+          "folds": [
+            0.742682140554481,
+            0.720043724745784,
+            0.7123625499851804,
+            0.7204263560161436
+          ],
+          "mean": 0.7238786928253973,
+          "mean_delta": 0.01808180022302841,
+          "paired_deltas": [
+            0.018093942186391376,
+            0.026298120063494634,
+            0.018598931477778025,
+            0.009336207164449606
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.013074361705679834
+        }
+      },
+      "reference": "B",
+      "selected": [
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7161440319475618,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7186860889781693,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7223306145301241,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7180487396995435,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "C/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6853033458522616,
+            0.6645391807260157,
+            0.6540271453101372,
+            0.6701780527014009
+          ],
+          "mean": 0.6685119311474538,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.01304248615723919
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6229720960415315,
+            0.6106666666666667,
+            0.6026143790849673,
+            0.6007802340702211
+          ],
+          "mean": 0.6092583439658465,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.01010067630679018
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6611570247933884,
+            0.6686131386861314,
+            0.6447552447552447,
+            0.6390041493775933
+          ],
+          "mean": 0.6533823894030895,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.013827292940420248
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.588957055214724,
+            0.561963190184049,
+            0.5656441717791411,
+            0.5668711656441717
+          ],
+          "mean": 0.5708588957055214,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.012244349595028835
+        },
+        "macro_f1": {
+          "folds": [
+            0.7557599785789856,
+            0.7497142857142858,
+            0.7431142339528971,
+            0.7415327550719204
+          ],
+          "mean": 0.7475303133295222,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.006531196613424324
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7431603592345809,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7436405212237309,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.744615468021653,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7447673656887345,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "C/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6821198292320992,
+            0.6429554622268637,
+            0.6477179714443595,
+            0.6443611302843366
+          ],
+          "mean": 0.6542885982969148,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.018661414263359426
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6131191432396251,
+            0.5927367055771725,
+            0.5802469135802469,
+            0.5895140664961637
+          ],
+          "mean": 0.5939042072233021,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.01386087817638572
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6745213549337261,
+            0.6286107290233838,
+            0.6578538102643857,
+            0.6154873164218959
+          ],
+          "mean": 0.6441183026608479,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.026914853208904563
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.561963190184049,
+            0.5607361963190184,
+            0.5190184049079755,
+            0.5656441717791411
+          ],
+          "mean": 0.5518404907975459,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.021980548600814147
+        },
+        "macro_f1": {
+          "folds": [
+            0.7516166058403448,
+            0.7360764941096307,
+            0.7323440005967701,
+            0.7329073222654229
+          ],
+          "mean": 0.7382361057030421,
+          "mean_delta": 0.0,
+          "paired_deltas": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positive_folds": 0,
+          "sample_sd": 0.009070364595155615
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7391269783087199,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.738066641230913,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7407879274808981,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7398560496930578,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "C_all_numeric/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.699911315247869,
+            0.6959831613692693,
+            0.6980060282875172,
+            0.7043921440080924
+          ],
+          "mean": 0.699573162228187,
+          "mean_delta": 0.031061231080733137,
+          "paired_deltas": [
+            0.014607969395607379,
+            0.0314439806432536,
+            0.04397888297738006,
+            0.03421409130669151
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.0035907727958759722
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6499694563225412,
+            0.6462668298653611,
+            0.6451612903225806,
+            0.6487804878048781
+          ],
+          "mean": 0.6475445160788402,
+          "mean_delta": 0.03828617211299362,
+          "paired_deltas": [
+            0.02699736028100974,
+            0.03560016319869441,
+            0.04254691123761334,
+            0.048000253734656995
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.002215115373857484
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6472019464720195,
+            0.6446886446886447,
+            0.6400966183574879,
+            0.6448484848484849
+          ],
+          "mean": 0.6442089235916593,
+          "mean_delta": -0.00917346581143022,
+          "paired_deltas": [
+            -0.013955078321368997,
+            -0.02392449399748664,
+            -0.0046586263977568265,
+            0.005844335470891582
+          ],
+          "positive_folds": 1,
+          "sample_sd": 0.002972564057817105
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.652760736196319,
+            0.6478527607361964,
+            0.6503067484662577,
+            0.652760736196319
+          ],
+          "mean": 0.650920245398773,
+          "mean_delta": 0.08006134969325157,
+          "paired_deltas": [
+            0.06380368098159506,
+            0.0858895705521473,
+            0.08466257668711663,
+            0.0858895705521473
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.0023495143748621656
+        },
+        "macro_f1": {
+          "folds": [
+            0.7689948903656872,
+            0.766643970053869,
+            0.765546796599365,
+            0.7680742485954386
+          ],
+          "mean": 0.76731497640359,
+          "mean_delta": 0.019784663074067732,
+          "paired_deltas": [
+            0.013234911786701664,
+            0.016929684339583195,
+            0.02243256264646787,
+            0.0265414935235182
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.0015248294465063982
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7677181942981743,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7660258504321704,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.767026647933792,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7644024466673649,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "C_all_numeric/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6977455300995556,
+            0.6947111730022033,
+            0.6953906643410405,
+            0.702516774684155
+          ],
+          "mean": 0.6975910355317385,
+          "mean_delta": 0.043302437234823826,
+          "paired_deltas": [
+            0.015625700867456405,
+            0.05175571077533958,
+            0.04767269289668097,
+            0.05815564439981835
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.0035318558075044253
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6365979381443299,
+            0.6373486297004461,
+            0.6333333333333333,
+            0.6470588235294118
+          ],
+          "mean": 0.6385846811768803,
+          "mean_delta": 0.044680473953578215,
+          "paired_deltas": [
+            0.023478794904704725,
+            0.04461192412327364,
+            0.05308641975308637,
+            0.05754475703324813
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.0059122109207604264
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6702849389416553,
+            0.6631299734748011,
+            0.6630872483221476,
+            0.6755674232309746
+          ],
+          "mean": 0.6680173959923947,
+          "mean_delta": 0.023899093331546772,
+          "paired_deltas": [
+            -0.004236415992070808,
+            0.0345192444514173,
+            0.0052334380577618855,
+            0.060080106809078715
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.006064594442224049
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6061349693251534,
+            0.6134969325153374,
+            0.6061349693251534,
+            0.6208588957055214
+          ],
+          "mean": 0.6116564417177914,
+          "mean_delta": 0.05981595092024544,
+          "paired_deltas": [
+            0.04417177914110437,
+            0.05276073619631905,
+            0.08711656441717797,
+            0.05521472392638038
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.007048543124586498
+        },
+        "macro_f1": {
+          "folds": [
+            0.7640890498103425,
+            0.7637621357342224,
+            0.7616031318187653,
+            0.7703502210132609
+          ],
+          "mean": 0.7649511345941478,
+          "mean_delta": 0.026715028891105636,
+          "paired_deltas": [
+            0.012472443969997693,
+            0.02768564162459164,
+            0.029259131221995194,
+            0.037442898747838016
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.0037645790029516434
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7656583645900371,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7675879811797354,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7651986560421458,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7593517432634215,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "C_char/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6973371188052627,
+            0.6780314310067277,
+            0.6645724808361035,
+            0.6802417878715912
+          ],
+          "mean": 0.6800457046299213,
+          "mean_delta": 0.011533773482467452,
+          "paired_deltas": [
+            0.01203377295300112,
+            0.013492250280711993,
+            0.01054533552596637,
+            0.010063735170190324
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.013447545074889117
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.634900193174501,
+            0.633377135348226,
+            0.6182519280205655,
+            0.609254498714653
+          ],
+          "mean": 0.6239459388144865,
+          "mean_delta": 0.01468759484863974,
+          "paired_deltas": [
+            0.011928097132969495,
+            0.022710468681559348,
+            0.01563754893559821,
+            0.008474264644431906
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.012345084416752037
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6680216802168022,
+            0.6817538896746818,
+            0.6491228070175439,
+            0.6396761133603239
+          ],
+          "mean": 0.6596436225673379,
+          "mean_delta": 0.006261233164248481,
+          "paired_deltas": [
+            0.006864655423413746,
+            0.013140750988550387,
+            0.004367562262299174,
+            0.0006719639827306167
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.01887189043083932
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6049079754601226,
+            0.5914110429447853,
+            0.5901840490797546,
+            0.5815950920245399
+          ],
+          "mean": 0.5920245398773005,
+          "mean_delta": 0.021165644171779158,
+          "paired_deltas": [
+            0.01595092024539868,
+            0.02944785276073625,
+            0.024539877300613577,
+            0.014723926380368124
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.009635352956556015
+        },
+        "macro_f1": {
+          "folds": [
+            0.7629413482696192,
+            0.7633220795333326,
+            0.7519886034870046,
+            0.7461432170372033
+          ],
+          "mean": 0.75609881208179,
+          "mean_delta": 0.008568498752267728,
+          "paired_deltas": [
+            0.007181369690633654,
+            0.013607793819046865,
+            0.008874369534107474,
+            0.004610461965282919
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.008465687244059885
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7472285083605209,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7486684838809169,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7487047344829576,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7511990467553092,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "C_char/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6795182378059318,
+            0.6624897679405757,
+            0.6585953805160982,
+            0.6766396971301496
+          ],
+          "mean": 0.6693107708481889,
+          "mean_delta": 0.015022172551274054,
+          "paired_deltas": [
+            -0.002601591426167449,
+            0.019534305713711952,
+            0.01087740907173873,
+            0.032278566845812984
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.010315865010984413
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.617906683480454,
+            0.602827763496144,
+            0.5985205110961668,
+            0.5963734049697784
+          ],
+          "mean": 0.6039070907606358,
+          "mean_delta": 0.010002883537333723,
+          "paired_deltas": [
+            0.004787540240828836,
+            0.010091057918971469,
+            0.018273597515919837,
+            0.006859338473614751
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.009711251305259256
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6355382619974059,
+            0.6329284750337382,
+            0.6622023809523809,
+            0.658753709198813
+          ],
+          "mean": 0.6473557067955845,
+          "mean_delta": 0.003237404134736638,
+          "paired_deltas": [
+            -0.038983092936320185,
+            0.004317746010354395,
+            0.004348570687995212,
+            0.04326639277691713
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.015254892222607539
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6012269938650306,
+            0.5754601226993865,
+            0.5460122699386503,
+            0.5447852760736196
+          ],
+          "mean": 0.5668711656441717,
+          "mean_delta": 0.015030674846625763,
+          "paired_deltas": [
+            0.03926380368098159,
+            0.014723926380368124,
+            0.026993865030674802,
+            -0.020858895705521463
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.026938034846748657
+        },
+        "macro_f1": {
+          "folds": [
+            0.7503233107804747,
+            0.7419221605312833,
+            0.7425866272967069,
+            0.7411116787431988
+          ],
+          "mean": 0.743985944337916,
+          "mean_delta": 0.0057498386348737995,
+          "paired_deltas": [
+            -0.001293295059870192,
+            0.005845666421652629,
+            0.010242626699936808,
+            0.008204356477775954
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.004267743662974645
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7463492319211472,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7424660919460809,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7466333336634431,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7447189971783779,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "C_cosine/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6974991532654484,
+            0.6801392829655113,
+            0.6690825255114301,
+            0.6817827227179962
+          ],
+          "mean": 0.6821259211150965,
+          "mean_delta": 0.013613989967642681,
+          "paired_deltas": [
+            0.012195807413186821,
+            0.015600102239495595,
+            0.015055380201292934,
+            0.011604670016595375
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.011698019090135408
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6350592638802246,
+            0.6440251572327044,
+            0.6221374045801527,
+            0.6164469554300063
+          ],
+          "mean": 0.629417195280772,
+          "mean_delta": 0.02015885131492534,
+          "paired_deltas": [
+            0.012087167838693125,
+            0.03335849056603768,
+            0.019523025495185364,
+            0.015666721359785196
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.01246926842148659
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6459390862944162,
+            0.6606451612903226,
+            0.6459709379128138,
+            0.6311053984575835
+          ],
+          "mean": 0.6459151459887841,
+          "mean_delta": -0.007467243414305436,
+          "paired_deltas": [
+            -0.015217938498972239,
+            -0.00796797739580879,
+            0.0012156931575690866,
+            -0.0078987509200098
+          ],
+          "positive_folds": 1,
+          "sample_sd": 0.012059652546107073
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6245398773006134,
+            0.6282208588957056,
+            0.6,
+            0.6024539877300613
+          ],
+          "mean": 0.6138036809815951,
+          "mean_delta": 0.04294478527607362,
+          "paired_deltas": [
+            0.035582822085889476,
+            0.0662576687116565,
+            0.03435582822085892,
+            0.03558282208588959
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.014634184591259602
+        },
+        "macro_f1": {
+          "folds": [
+            0.7607445416663791,
+            0.7671676173760421,
+            0.7537549238261627,
+            0.7490295230550534
+          ],
+          "mean": 0.7576741514809093,
+          "mean_delta": 0.010143838151387113,
+          "paired_deltas": [
+            0.004984563087393479,
+            0.017453331661756333,
+            0.010640689873265607,
+            0.007496767983133035
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.007950747063933143
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7553550275504914,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7564755715305846,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7580709960985937,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7547636835766022,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "C_cosine/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6933404978181446,
+            0.6757132004974489,
+            0.6619878402572945,
+            0.6770098534378948
+          ],
+          "mean": 0.6770128480026956,
+          "mean_delta": 0.022724249705780908,
+          "paired_deltas": [
+            0.011220668586045313,
+            0.032757738270585146,
+            0.014269868812935016,
+            0.03264872315355816
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.012832667933190475
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.628719275549806,
+            0.6296538210320052,
+            0.6033222591362126,
+            0.6105263157894737
+          ],
+          "mean": 0.6180554178768743,
+          "mean_delta": 0.024151210653572314,
+          "paired_deltas": [
+            0.01560013231018087,
+            0.03691711545483267,
+            0.023075345555965687,
+            0.021012249293310026
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.013190832181702689
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.66484268125855,
+            0.6731843575418994,
+            0.6579710144927536,
+            0.6581560283687943
+          ],
+          "mean": 0.6635385204154993,
+          "mean_delta": 0.019420217754651442,
+          "paired_deltas": [
+            -0.009678673675176164,
+            0.04457362851851565,
+            0.00011720422836791755,
+            0.04266871194689836
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.007181256904986212
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.596319018404908,
+            0.5914110429447853,
+            0.5570552147239264,
+            0.5693251533742332
+          ],
+          "mean": 0.5785276073619632,
+          "mean_delta": 0.026687116564417218,
+          "paired_deltas": [
+            0.03435582822085892,
+            0.030674846625766916,
+            0.03803680981595092,
+            0.0036809815950921143
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.01851365283886507
+        },
+        "macro_f1": {
+          "folds": [
+            0.7592521108931826,
+            0.760506159414259,
+            0.7447931547157535,
+            0.7487098525833116
+          ],
+          "mean": 0.7533153194016267,
+          "mean_delta": 0.015079213698584532,
+          "paired_deltas": [
+            0.007635505052837721,
+            0.024429665304628312,
+            0.012449154118983397,
+            0.015802530317888697
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.007762973847034625
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7507232447720195,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.752226395164989,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7560860037718636,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7528620823365769,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "C_length/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6859124017702144,
+            0.6645712948467936,
+            0.6551612931124862,
+            0.6710689742372649
+          ],
+          "mean": 0.6691784909916898,
+          "mean_delta": 0.0006665598442359144,
+          "paired_deltas": [
+            0.0006090559179527943,
+            3.211412077785969e-05,
+            0.0011341478023489948,
+            0.0008909215358640088
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.012926791165994746
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6207792207792208,
+            0.6137424949966644,
+            0.6065359477124183,
+            0.599479843953186
+          ],
+          "mean": 0.6101343768603724,
+          "mean_delta": 0.0008760328945257301,
+          "paired_deltas": [
+            -0.0021928752623107117,
+            0.003075828329997754,
+            0.0039215686274509665,
+            -0.0013003901170350884
+          ],
+          "positive_folds": 2,
+          "sample_sd": 0.009179669245044484
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6593103448275862,
+            0.672514619883041,
+            0.6489510489510489,
+            0.6376210235131397
+          ],
+          "mean": 0.6545992592937039,
+          "mean_delta": 0.0012168698906144804,
+          "paired_deltas": [
+            -0.0018466799658022337,
+            0.003901481196909584,
+            0.004195804195804231,
+            -0.0013831258644536604
+          ],
+          "positive_folds": 2,
+          "sample_sd": 0.014869624992456188
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.5865030674846625,
+            0.5644171779141104,
+            0.5693251533742332,
+            0.5656441717791411
+          ],
+          "mean": 0.5714723926380368,
+          "mean_delta": 0.0006134969325153339,
+          "paired_deltas": [
+            -0.0024539877300614465,
+            0.0024539877300613355,
+            0.0036809815950921143,
+            -0.0012269938650306678
+          ],
+          "positive_folds": 2,
+          "sample_sd": 0.010235168716762522
+        },
+        "macro_f1": {
+          "folds": [
+            0.7543865417283139,
+            0.7517388917565688,
+            0.7456492908546777,
+            0.7406908422219918
+          ],
+          "mean": 0.7481163916403879,
+          "mean_delta": 0.000586078310865823,
+          "paired_deltas": [
+            -0.0013734368506717054,
+            0.0020246060422830503,
+            0.0025350569017805746,
+            -0.0008419128499286277
+          ],
+          "positive_folds": 2,
+          "sample_sd": 0.006155286607698675
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7418128249596894,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7436203262088315,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7436999020155725,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7466059214297044,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "C_length/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6830083612550027,
+            0.6424600347127463,
+            0.648660599753104,
+            0.6677966121299866
+          ],
+          "mean": 0.66048140196271,
+          "mean_delta": 0.006192803665795138,
+          "paired_deltas": [
+            0.0008885320229035099,
+            -0.0004954275141174636,
+            0.0009426283087444753,
+            0.02343548184565003
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.018488530112700817
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6135298057602143,
+            0.5910563836681789,
+            0.5817438692098093,
+            0.5926430517711172
+          ],
+          "mean": 0.59474327760233,
+          "mean_delta": 0.000839070379027862,
+          "paired_deltas": [
+            0.00041066252058918895,
+            -0.0016803219089935872,
+            0.0014969556295623132,
+            0.003128985274953533
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.013415443764635503
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6755162241887905,
+            0.6263736263736264,
+            0.6539050535987749,
+            0.666156202143951
+          ],
+          "mean": 0.6554877765762858,
+          "mean_delta": 0.011369473915437828,
+          "paired_deltas": [
+            0.0009948692550644234,
+            -0.0022371026497574054,
+            -0.003948756665610786,
+            0.05066888572205508
+          ],
+          "positive_folds": 2,
+          "sample_sd": 0.02133145386439326
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.561963190184049,
+            0.5595092024539877,
+            0.5239263803680981,
+            0.5337423312883436
+          ],
+          "mean": 0.5447852760736196,
+          "mean_delta": -0.007055214723926367,
+          "paired_deltas": [
+            0.0,
+            -0.0012269938650306678,
+            0.004907975460122671,
+            -0.03190184049079747
+          ],
+          "positive_folds": 1,
+          "sample_sd": 0.018876042141863923
+        },
+        "macro_f1": {
+          "folds": [
+            0.7519274195119262,
+            0.7349366804071642,
+            0.7327939928720253,
+            0.7397570158590736
+          ],
+          "mean": 0.7398537771625474,
+          "mean_delta": 0.0016176714595051989,
+          "paired_deltas": [
+            0.00031081367158136697,
+            -0.001139813702466519,
+            0.0004499922752552177,
+            0.00684969359365073
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.008559606631558605
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7390317728010217,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7387833863072514,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.740550553734848,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7392851566016105,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "C_overlap/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6900717620364818,
+            0.6799796662099468,
+            0.6687037866323786,
+            0.6796859092752334
+          ],
+          "mean": 0.6796102810385102,
+          "mean_delta": 0.01109834989105632,
+          "paired_deltas": [
+            0.004768416184220192,
+            0.015440485483931066,
+            0.014676641322241446,
+            0.009507856573832574
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.00872804617190979
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6347003154574132,
+            0.6383526383526383,
+            0.6081946222791293,
+            0.6246016571064372
+          ],
+          "mean": 0.6264623082989045,
+          "mean_delta": 0.017203964333057903,
+          "paired_deltas": [
+            0.011728219415881758,
+            0.027685971685971644,
+            0.00558024319416206,
+            0.02382142303621615
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.013495864627204458
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6532467532467533,
+            0.6711772665764547,
+            0.6358768406961178,
+            0.649867374005305
+          ],
+          "mean": 0.6525420586311577,
+          "mean_delta": -0.000840330771931741,
+          "paired_deltas": [
+            -0.00791027154663515,
+            0.002564127890323342,
+            -0.008878404059126876,
+            0.01086322462771172
+          ],
+          "positive_folds": 2,
+          "sample_sd": 0.014521834093711642
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6171779141104294,
+            0.6085889570552148,
+            0.5828220858895705,
+            0.6012269938650306
+          ],
+          "mean": 0.6024539877300613,
+          "mean_delta": 0.03159509202453989,
+          "paired_deltas": [
+            0.02822085889570547,
+            0.04662576687116571,
+            0.01717791411042946,
+            0.03435582822085892
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.014621319371549691
+        },
+        "macro_f1": {
+          "folds": [
+            0.7613431931320729,
+            0.7650962575904838,
+            0.7451604852535862,
+            0.7555023714654655
+          ],
+          "mean": 0.7567755768604021,
+          "mean_delta": 0.0092452635308799,
+          "paired_deltas": [
+            0.005583214553087301,
+            0.015381971876198053,
+            0.002046251300689139,
+            0.013969616393545103
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.008691533260010475
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7514542690590439,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7495180198439914,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7549763961042562,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.751641552316518,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "C_overlap/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6723572673550521,
+            0.6553373339915874,
+            0.6628458387454257,
+            0.6756528376449291
+          ],
+          "mean": 0.6665483194342485,
+          "mean_delta": 0.012259721137333812,
+          "paired_deltas": [
+            -0.00976256187704716,
+            0.012381871764723718,
+            0.015127867301066189,
+            0.0312917073605925
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.00923815792680711
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6162570888468809,
+            0.5954983922829582,
+            0.5872053872053872,
+            0.6217478318879253
+          ],
+          "mean": 0.6051771750557879,
+          "mean_delta": 0.011272967832485825,
+          "paired_deltas": [
+            0.0031379456072557765,
+            0.002761686705785693,
+            0.006958473625140238,
+            0.03223376539176159
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.016472352108608635
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.633419689119171,
+            0.6256756756756757,
+            0.6507462686567164,
+            0.6812865497076024
+          ],
+          "mean": 0.6477820457897914,
+          "mean_delta": 0.003663743128943492,
+          "paired_deltas": [
+            -0.0411016658145551,
+            -0.00293505334770805,
+            -0.007107541607669354,
+            0.06579923328570647
+          ],
+          "positive_folds": 1,
+          "sample_sd": 0.02467324656883641
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6,
+            0.5680981595092025,
+            0.5349693251533743,
+            0.5717791411042945
+          ],
+          "mean": 0.5687116564417178,
+          "mean_delta": 0.01687116564417182,
+          "paired_deltas": [
+            0.03803680981595092,
+            0.007361963190184118,
+            0.015950920245398792,
+            0.00613496932515345
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.026628876581853613
+        },
+        "macro_f1": {
+          "folds": [
+            0.7491968625964616,
+            0.7372102163532211,
+            0.7354322627809058,
+            0.7569252955824022
+          ],
+          "mean": 0.7446911593282477,
+          "mean_delta": 0.006455053625205542,
+          "paired_deltas": [
+            -0.0024197432438832767,
+            0.0011337222435904293,
+            0.003088262184135715,
+            0.024017973316979302
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.010192597393801529
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7447515886622652,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7444569590892901,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7545445196727675,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7450529571183991,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "C_relations/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6973573589400505,
+            0.6800773318205914,
+            0.6713229317252837,
+            0.6832612604581118
+          ],
+          "mean": 0.6830047207360094,
+          "mean_delta": 0.014492789588555488,
+          "paired_deltas": [
+            0.012054013087788862,
+            0.01553815109457568,
+            0.017295786415146508,
+            0.013083207756710902
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.010818161217729194
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6426351771286514,
+            0.63875,
+            0.6223067173637515,
+            0.6278195488721805
+          ],
+          "mean": 0.6328778608411458,
+          "mean_delta": 0.02361951687529923,
+          "paired_deltas": [
+            0.019663081087119894,
+            0.02808333333333335,
+            0.01969233827878425,
+            0.027039314801959424
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.009434384520296022
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6511335012594458,
+            0.6509554140127388,
+            0.6435124508519003,
+            0.6414852752880922
+          ],
+          "mean": 0.6467716603530442,
+          "mean_delta": -0.006610729050045172,
+          "paired_deltas": [
+            -0.010023523533942647,
+            -0.01765772467339255,
+            -0.0012427939033443636,
+            0.0024811259104988714
+          ],
+          "positive_folds": 1,
+          "sample_sd": 0.005003257752207076
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6343558282208589,
+            0.6269938650306749,
+            0.6024539877300613,
+            0.6147239263803681
+          ],
+          "mean": 0.6196319018404908,
+          "mean_delta": 0.04877300613496935,
+          "paired_deltas": [
+            0.04539877300613493,
+            0.06503067484662584,
+            0.036809815950920255,
+            0.047852760736196376
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.014025708138635807
+        },
+        "macro_f1": {
+          "folds": [
+            0.7654380939093208,
+            0.7632584951456312,
+            0.7535799429168062,
+            0.7563293168944074
+          ],
+          "mean": 0.7596514622165413,
+          "mean_delta": 0.012121148887019179,
+          "paired_deltas": [
+            0.009678115330335246,
+            0.013544209431345378,
+            0.010465708963909082,
+            0.014796561822487009
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.005609390610035134
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7533448909376488,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7528318508515478,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7579205718451979,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7568123901089935,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "C_relations/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6933315406566876,
+            0.6562951928367702,
+            0.6654451162032787,
+            0.6795124323614768
+          ],
+          "mean": 0.6736460705145533,
+          "mean_delta": 0.01935747221763856,
+          "paired_deltas": [
+            0.011211711424588322,
+            0.013339730609906453,
+            0.017727144758919233,
+            0.035151302077140234
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.016230018934481717
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6399482870071105,
+            0.5955555555555555,
+            0.5940199335548173,
+            0.6178010471204188
+          ],
+          "mean": 0.6118312058094755,
+          "mean_delta": 0.01792699858617347,
+          "paired_deltas": [
+            0.026829143767485353,
+            0.002818849978382998,
+            0.013773019974570366,
+            0.028286980624255165
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.021666775416673698
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6762295081967213,
+            0.6171052631578947,
+            0.6478260869565218,
+            0.6619915848527349
+          ],
+          "mean": 0.6507881107909681,
+          "mean_delta": 0.006669808130120303,
+          "paired_deltas": [
+            0.0017081532629952267,
+            -0.011505465865489062,
+            -0.010027723307863945,
+            0.04650426843083899
+          ],
+          "positive_folds": 2,
+          "sample_sd": 0.025272451027939593
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6073619631901841,
+            0.5754601226993865,
+            0.5484662576687117,
+            0.5791411042944785
+          ],
+          "mean": 0.5776073619631903,
+          "mean_delta": 0.025766871165644217,
+          "paired_deltas": [
+            0.04539877300613504,
+            0.014723926380368124,
+            0.02944785276073625,
+            0.013496932515337456
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.024093590127347877
+        },
+        "macro_f1": {
+          "folds": [
+            0.7664884511663169,
+            0.7362318840579709,
+            0.7388084045750845,
+            0.7530260497752879
+          ],
+          "mean": 0.7486386973936652,
+          "mean_delta": 0.010402591690622909,
+          "paired_deltas": [
+            0.014871845325972077,
+            0.00015538994834018993,
+            0.006464403978314381,
+            0.020118727509864986
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.014005073422521167
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7483402842251229,
+          "threshold": -0.5
+        },
+        {
+          "C": 10.0,
+          "inner_mean_macro_f1": 0.7495729886706476,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7527944067121188,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7488131236769423,
+          "threshold": -0.5
+        }
+      ]
+    },
+    "C_writing/linear_svm": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6967943634793732,
+            0.6838874582349493,
+            0.6896951712353714,
+            0.6997029983322572
+          ],
+          "mean": 0.6925199978204877,
+          "mean_delta": 0.024008066673033956,
+          "paired_deltas": [
+            0.011491017627111577,
+            0.019348277508933642,
+            0.035668025925234215,
+            0.029524945630856392
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.007126618718340597
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.6404907975460122,
+            0.6480446927374302,
+            0.6404425322679779,
+            0.6506765067650676
+          ],
+          "mean": 0.6449136323291219,
+          "mean_delta": 0.035655288363275334,
+          "paired_deltas": [
+            0.01751870150448076,
+            0.03737802607076346,
+            0.03782815318301058,
+            0.04989627269484653
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.005246156190342247
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6404907975460122,
+            0.6557788944723618,
+            0.6416256157635468,
+            0.6522811344019729
+          ],
+          "mean": 0.6475441105459735,
+          "mean_delta": -0.005838278857116019,
+          "paired_deltas": [
+            -0.020666227247376212,
+            -0.012834244213769552,
+            -0.003129628991697886,
+            0.013276985024379573
+          ],
+          "positive_folds": 1,
+          "sample_sd": 0.007638256042047929
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.6404907975460122,
+            0.6404907975460122,
+            0.6392638036809816,
+            0.649079754601227
+          ],
+          "mean": 0.6423312883435583,
+          "mean_delta": 0.07147239263803681,
+          "paired_deltas": [
+            0.05153374233128827,
+            0.07852760736196318,
+            0.07361963190184051,
+            0.0822085889570553
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.004536006751087725
+        },
+        "macro_f1": {
+          "folds": [
+            0.7630635096239038,
+            0.7688559715876293,
+            0.7631703591708525,
+            0.7699560380939223
+          ],
+          "mean": 0.766261469619077,
+          "mean_delta": 0.018731156289554768,
+          "paired_deltas": [
+            0.00730353104491821,
+            0.019141685873343528,
+            0.02005612521795541,
+            0.02842328302200192
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.003658924642295578
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7679248635992982,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7670486284855356,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7669271454525637,
+          "threshold": -0.25
+        },
+        {
+          "C": 0.1,
+          "inner_mean_macro_f1": 0.7607451195747977,
+          "threshold": -0.25
+        }
+      ]
+    },
+    "C_writing/logistic_regression": {
+      "metrics": {
+        "average_precision": {
+          "folds": [
+            0.6925397489806258,
+            0.6824959425590262,
+            0.6858507798742622,
+            0.6981641339252668
+          ],
+          "mean": 0.6897626513347952,
+          "mean_delta": 0.03547405303788048,
+          "paired_deltas": [
+            0.010419919748526518,
+            0.03954048033216251,
+            0.03813280842990274,
+            0.05380300364093016
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.006985818391762092
+        },
+        "clickbait_f1": {
+          "folds": [
+            0.634020618556701,
+            0.6361290322580645,
+            0.6312378483473753,
+            0.6452028332260141
+          ],
+          "mean": 0.6366475830970387,
+          "mean_delta": 0.042743375873736666,
+          "paired_deltas": [
+            0.020901475317075868,
+            0.04339232668089199,
+            0.05099093476712835,
+            0.05568876672985046
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.006045035773256225
+        },
+        "clickbait_precision": {
+          "folds": [
+            0.6675712347354138,
+            0.6707482993197279,
+            0.6689560439560439,
+            0.6788617886178862
+          ],
+          "mean": 0.6715343416572679,
+          "mean_delta": 0.02741603899642006,
+          "paired_deltas": [
+            -0.006950120198312315,
+            0.04213757029634413,
+            0.011102233691658192,
+            0.06337447219599024
+          ],
+          "positive_folds": 3,
+          "sample_sd": 0.005055135244721082
+        },
+        "clickbait_recall": {
+          "folds": [
+            0.603680981595092,
+            0.6049079754601226,
+            0.5975460122699386,
+            0.6147239263803681
+          ],
+          "mean": 0.6052147239263803,
+          "mean_delta": 0.05337423312883435,
+          "paired_deltas": [
+            0.041717791411042926,
+            0.04417177914110426,
+            0.07852760736196318,
+            0.049079754601227044
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.007110567955302139
+        },
+        "macro_f1": {
+          "folds": [
+            0.762415922504033,
+            0.763833746898263,
+            0.7610228773496616,
+            0.769630834032734
+          ],
+          "mean": 0.764225845196173,
+          "mean_delta": 0.02598973949313077,
+          "paired_deltas": [
+            0.010799316663688163,
+            0.02775725278863228,
+            0.02867887675289149,
+            0.036723511767311146
+          ],
+          "positive_folds": 4,
+          "sample_sd": 0.0037816428782511354
+        }
+      },
+      "reference": "C",
+      "selected": [
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7631424913903313,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7639942177739862,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7628100192358351,
+          "threshold": -0.5
+        },
+        {
+          "C": 1.0,
+          "inner_mean_macro_f1": 0.7580891960008828,
+          "threshold": -0.5
+        }
+      ]
+    }
+  },
+  "training_groups": 12977,
+  "training_rows": 13506
+}

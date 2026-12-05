@@ -37,14 +37,29 @@ interpreted from the repository root unless they name a sibling protocol.
 | [README.md](README.md) | Data access, commands, current configuration, and later ablation ideas. |
 | [Group_Proposal.pdf](Group_Proposal.pdf) | Original group proposal and research motivation. |
 | [plan.md](plan.md) | Revised study design, A/B/C contrasts, metrics, and schedule. |
+| [Poster presentation Q&A](docs/presentation_qa.md) | Rubric-aligned English answers to 14 questions, with short spoken responses, project evidence, and follow-up notes. |
 | [Preprocessing protocol](docs/protocols/protocol.md) | Frozen source hashes, cleaning, grouping, split, seed, and environment. |
 | [Optional-feature protocol](docs/protocols/optional_features_protocol.md) | Cleaning and duplicate audit for captions, keywords, and description. |
 | [TF-IDF pre-experiment protocol](docs/protocols/tfidf_preexperiment_protocol.md) | Training-only candidate grid and selection rule. |
 | [Engineered-feature protocol](docs/protocols/engineered_features_protocol.md) | Definitions and train-only fitting for interpretable writing/relationship features. |
 | [TF-IDF pre-experiment results](docs/results/tfidf_preexperiment_results.md) | Selected settings, pilot scores, and integrity checks. |
 | [Output index](output/README.md) | Frozen evidence, poster tables and figures, inference timing, and error analysis. |
+| [Completed experiment archive](docs/results/experiment_archive.md) | Evaluation of every completed experiment family, evidence boundaries, and unperformed extensions. |
+| [Report archive protocol](docs/protocols/report_archive_protocol.md) | Exact-byte snapshots, private hash inventory, report extraction, and verification commands. |
+| [Final report tables and figures](output/final_report/README.md) | Fourteen tables, eight SVG/PNG figures, captions, and main-report/appendix recommendations. |
 | [Frozen primary error analysis](output/report_assets/primary_error_analysis.md) | Test errors, prediction changes, representative cases, and annotator-disagreement results. |
 | [Validation sensitivity analyses](docs/results/validation_sensitivities.md) | Body length, teaser–body lexical features, and annotator agreement for both classifiers, with reproduction instructions. |
+| [Continuation protocol](docs/protocols/continuation_protocol.md) | Approved training-only nested feature experiments, human-review sampling, and excluded body-mechanism work. |
+| [Continuation results](docs/results/continuation_results.md) | Reproduction checks, feature comparisons, and honest completion status of follow-ups. |
+| [Human error-review instructions](docs/results/error_review_instructions.md) | Independent blank review packets, category definitions, and agreement/adjudication commands. |
+| [Review and feature-validation protocol](docs/protocols/review_followup_protocol.md) | Completed-review checks, descriptive summaries, and training-only selection for the exploratory validation follow-up. |
+| [Review and feature-validation results](docs/results/review_followup_results.md) | First-round human agreement, disputed labels, and the matched-budget feature comparison. |
+| [Adjudication protocol](docs/protocols/adjudication_protocol.md) | Completed human-decision validation, private merging, aggregate reporting, and unchanged primary results. |
+| [Adjudication results](docs/results/adjudication_results.md) | Final diagnostic counts, corpus-label differences, retained uncertainty, and interpretation. |
+| [Official holdout protocol](docs/protocols/official_holdout_protocol.md) | Additional same-period data, original-study overlap exclusions, and frozen-model evaluation. |
+| [Official holdout results](docs/results/official_holdout_results.md) | Six frozen classifiers on 17,450 additional posts; not external-domain transfer. |
+| [Transformer benchmark protocol](docs/protocols/transformer_benchmark_protocol.md) | Fixed DistilBERT revision, three seeds, 512-subword policy, length-matched controls, and selection lock. |
+| [Transformer benchmark results](docs/results/transformer_benchmark_results.md) | Completed three-seed scores, length-matched controls, token coverage, and uncertain article gains. |
 
 Machine-readable audits and detailed scores are under
 `data/processed/`, `data/processed/optional/`,
@@ -169,28 +184,29 @@ for every comparable run. The following inputs are already available:
 
 Completed validation comparisons and remaining experiments:
 
-1. **Writing cues:** Compare C against C plus the seven `post_*_count`
-   features from the engineered sidecar. A writing-cues-only teaser model
-   can be a descriptive reference, but not a replacement for A.
+1. **Writing cues:** The continuation compares C against C plus the seven
+   writing counts using nested training-group folds. See
+   `output/exploratory_features/summary.md`. This does not replace A or
+   the published primary results.
 2. **Text alignment:** The [validation results](docs/results/validation_sensitivities.md)
    compare C against C plus the four `post_body_*` relation features.
-   A follow-up could separately compare B against B plus the four
-   `post_title_*` features. Then try C plus both sets, and finally C plus
-   all 15 sidecar columns. This isolates body alignment, title alignment,
-   and writing cues rather than attributing a combined gain to one source.
+   The continuation separates cosine, lexical overlaps, and length ratio,
+   then compares all four relations and all 15 numeric features.
+   A B-plus-title-relations comparison remains a separate future experiment.
    Never give A a title/body relation feature it cannot observe.
 3. **Character n-grams:** Add a new **post-only** character TF-IDF block
    with `analyzer="char"` and `ngram_range=(3, 5)` to each of A/B/C,
    keeping the original word blocks and the same character settings in
-   all three conditions. This representation has **not** been generated
-   yet. Predeclare its vocabulary cap and relative block weight using
-   training-only group folds (or validation), fit vocabulary/IDF on train,
-   and compare against each condition's unchanged word baseline. A
+   all three conditions. The continuation fits this block separately
+   inside every fold with a fixed 25,000-term cap and weight 0.5, then
+   compares it against each condition's word baseline. A
    `char_wb` variant is a *separate* experiment, not an implicit swap.
 4. **Body length:** The [validation results](docs/results/validation_sensitivities.md)
    compare 200, 500, 1,000, and 1,500 words from `body_full`. Each body
    vocabulary was fitted on training rows. The separate [wrong-body
    control](docs/results/matched_body_validation.md) swaps bodies between matched posts.
+   No new swaps, body-only models, or article-only models are included
+   in the approved continuation.
 5. **Optional metadata:** Append captions, keywords, and description
    one field at a time to C, with explicit missingness indicators. These
    are not part of the main comparison. The optional audit reports
@@ -208,7 +224,133 @@ Macro-F1 differences. Use validation for predeclared ablation decisions,
 reserve test for the final evaluation, and label additional comparisons
 exploratory rather than using them to revise the primary C-A/C-B claims.
 
+## Exploratory continuation
+
+Completed training-only comparisons favor the seven writing cues as a compact
+addition: mean Macro-F1 improved by 2.60 points for LR and 1.87 for SVM,
+with Macro-F1 and AP gains in all four outer folds. All 15 numeric features
+gave slightly higher mean Macro-F1. See the
+[continuation results](docs/results/continuation_results.md) for the complete
+interpretation, including weaker additions and the difference from the earlier
+validation findings. These results do not change the primary test comparison.
+
+Use CPython 3.11.9 with `requirements-exploratory.txt` for the December 4
+continuation. This matches the recorded validation sensitivity environment;
+it is separate from the historical freeze environment in
+`requirements-freeze.txt`.
+
+```powershell
+python -m pip install -r requirements-exploratory.txt
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:OMP_NUM_THREADS = "1"
+python scripts/evaluate_feature_ablations.py
+python scripts/review_errors.py prepare
+```
+
+Feature ablations use only the 13,506 training rows, with four outer and
+three inner group folds. Encoders and numeric scalers are fitted inside
+each fitting partition. All variants use the same regularization and
+threshold grid. Summaries retain Macro-F1, AP, clickbait precision and
+recall, fold dispersion, and paired changes against the matching baseline.
+Because the word configuration was historically selected on the full
+training split, this is an exploratory stability analysis conditional on
+that configuration, not a new independent test.
+
+If processed data is held in another checkout, pass `--processed-dir PATH`.
+For validation reproduction, `evaluate_report_sensitivities.py` also accepts
+`--truth-path PATH`. Use fresh output paths: published summaries refuse
+replacement. `evaluate_feature_ablations.py --resume` can reuse complete
+fold checkpoints only when input, code, protocol, and runtime fingerprints
+match.
+
+Both 80-post human review packets have now been completed and checked against
+the frozen source text. Proposed-label agreement was 72.5% (kappa 0.469).
+The 130 disputed category/label cells span 59 posts and have now all received
+human adjudication. The merged private `data/error_review/resolved_review.csv`
+has 80 final records: 46 labels match the corpus, 30 differ, and four remain
+uncertain. Final extraction-noise flags cover 53 posts. The balanced diagnostic
+sample does not estimate corpus-wide label-error or noise rates. Original
+reviews and corpus labels remain unchanged. See the
+[adjudication results](docs/results/adjudication_results.md) for interpretation.
+
+The completed follow-up compares C, C plus seven writing cues, and C plus all
+15 numeric features on the already-used validation split, with all
+regularization and threshold choices made in training folds. Seven writing
+cues improved LR Macro-F1 from 0.7690 to 0.7808 and SVM from 0.7723 to 0.7848;
+AP also improved. All 15 features offered no further Macro-F1 or AP gain there.
+Recall increased while precision decreased. Its commands are:
+
+```powershell
+python scripts/review_errors.py summarize --reviewer-a data/error_review/reviewer_a.csv --reviewer-b data/error_review/reviewer_b.csv --confirm-independent-human-review
+python scripts/analyze_error_reviews.py
+python scripts/validate_selected_features.py
+python scripts/summarize_adjudication.py
+```
+
+These outputs already exist after a completed run; use fresh output and private
+destinations when reproducing rather than replacing them. No human review
+feedback is used to select features or change the frozen test labels.
+An additional official holdout evaluation is complete; genuinely newer or
+independently sourced transfer data remain unavailable for the specified
+three-field task. See the secondary benchmarks below.
+
+## Secondary benchmarks
+
+The [official holdout](docs/results/official_holdout_results.md) uses 17,450
+additional labeled posts after complete-text checks and original-study
+duplicate exclusions. Frozen C scored 0.7565 LR / 0.7616 SVM Macro-F1,
+above A and B for both models. Both archives cover December 2016 through
+April 2017: this is same-benchmark stability evidence, not temporal or
+cross-source transfer. Models, vocabularies, and thresholds were not refitted.
+
+The completed [DistilBERT benchmark](docs/results/transformer_benchmark_results.md)
+reports mean Macro-F1 of 0.7956 / 0.7985 / 0.8036 for A/B/C across three seeds.
+All inputs outperform separate word-TF-IDF LR/SVM controls reading exactly
+the same trimmed text. C-A and C-B improve by 0.79 and 0.51 points, but both
+group-bootstrap intervals include zero; C's mean AP is slightly below A's.
+The 512-subword limit clips 58.2% of original test bodies; original 1,000-word
+primary C scores remain context rather than length-matched controls.
+This is a fixed two-epoch secondary benchmark on previously inspected splits,
+not independent confirmation or a replacement primary model.
+
+These scripts run from the local delivery directory:
+
+```powershell
+python scripts/audit_external_source.py --output output/external_extraction.json --extract-dir data/external/webis17-official-test
+python scripts/evaluate_official_holdout.py
+py -3.11 scripts/benchmark_transformer.py
+```
+
+On a fresh environment, install the pinned
+[Transformer dependencies](requirements-transformer.txt) into the isolated
+`data/runtime/transformer_deps` target. The benchmark imports that directory
+before the existing linear dependencies and never replaces system packages.
+Prepare the local model files with Hugging Face `snapshot_download` for
+`distilbert/distilbert-base-uncased`, revision
+`12040accade4e8a0f71eabdb258fecc2e7e948be`, allowing `config.json`,
+`model.safetensors`, `tokenizer.json`, `tokenizer_config.json`, `vocab.txt`,
+`README.md`, and `LICENSE`; use local directory
+`data/models/distilbert-base-uncased-12040acc`. Training loads these files
+offline and records their hashes.
+
+Completed public/private destinations refuse replacement. Use fresh
+`--output-dir` and `--private-dir` paths for reproductions. The source-audit
+script uses `--output` and requires a fresh extraction directory. An interrupted
+Transformer run can use `--resume` only with identical inputs, protocol,
+code, environment, and completed checkpoint hashes.
+
 ## Formal frozen evaluation
+
+The December 5 checkpoint seals all completed primary and exploratory
+evidence without retraining. See the
+[completed experiment inventory](docs/results/experiment_archive.md) and
+[final report assets](output/final_report/README.md). Verify public snapshots
+and report files with `python scripts/seal_report.py --verify`. In the full
+local project, add `--check-live --check-private` to verify corresponding
+working files and private models/reviews as well. Future experiments must
+use fresh destinations; neither the old outputs nor this snapshot should
+be overwritten. Figure production uses isolated `requirements-report.txt`,
+not the model-training environment.
 
 Use CPython 3.11.9. Install the recorded environment for that interpreter:
 

@@ -91,10 +91,10 @@ article.
   truncated; the preliminary audit counted 2,825 above 1,000 words.
 - Hold the split, samples, classifier family, and non-body fields fixed
   while comparing conditions. As secondary sensitivity analyses, repeat C
-  with 200-, 500-, and 1,500-word body caps. A within-split shuffled-body
-  control may be added if time permits to probe whether gains reflect
-  article-specific information rather than simply more text; label it
-  exploratory and never use it to select the main result.
+  with 200-, 500-, and 1,500-word body caps. These validation comparisons
+  are now published in `docs/results/validation_sensitivities.md`.
+  The December 4 continuation explicitly excludes new body-mechanism
+  experiments, including body-only/article-only models and further swaps.
 - As a separate ablation, add teaser/body TF-IDF cosine similarity, lexical
   overlap, and length ratio to C. Compute features without test-set fitting
   and compare against the same C model without these features. The core
@@ -145,3 +145,58 @@ or extracted media.
 This plan revises `Group_Proposal.pdf` (15 October 2026) while preserving its
 original research question, dataset, classical-model scope, and deliverables.
 The data source is Webis-Clickbait-17, version 2, Zenodo record 5530410.
+
+## Approved continuation, December 4
+
+The frozen primary results are unchanged. PR #3's validation work adds completed
+length, four-relation-feature, and rating-agreement comparisons. Its Macro-F1
+gains and AP declines are reported together; its validation data is already
+exploratory.
+
+Follow `docs/protocols/continuation_protocol.md` for the new work:
+
+1. Align documentation and run the full test suite plus a fresh reproduction
+   of the published validation sensitivity metrics.
+2. Run training-only nested group cross-validation for relation-feature
+   ablations, seven writing cues, all 15 numeric features, and teaser
+   character 3-5 grams. Use equal inner tuning budgets and preserve all
+   positive and negative metric changes.
+3. Prepare a stratified diagnostic error sample and two blank independent
+   human review packets. Do not report human agreement until actual
+   reviewers have completed them.
+4. Keep newer/unseen-outlet transfer evaluation and a pinned Transformer
+   benchmark as explicit pending extensions with data and compute
+   prerequisites, not completed claims.
+
+No new body-only models, article-only models, swap controls, or other
+body-mechanism exploration will be conducted in this continuation.
+
+After the two human packets were completed, the follow-up in
+`docs/protocols/review_followup_protocol.md` summarizes agreement and diagnostic
+strata, prepares unresolved cells for human adjudication, and compares the
+training-selected writing and full numeric blocks against a matched-budget C
+reference on the already-used validation split. No human-review observations
+enter feature selection, and the primary test results remain frozen.
+
+Human adjudication is now complete under
+`docs/protocols/adjudication_protocol.md`. The final 80-post diagnostic table
+retains four uncertain labels. Aggregate observations and corpus-label
+differences are reported in `docs/results/adjudication_results.md`, without
+relabeling data, recalculating primary scores, or selecting models from the
+reviewed test cases.
+
+## Secondary benchmark completion, December 5
+
+The pinned three-seed DistilBERT A/B/C comparison is complete, including
+word-TF-IDF LR/SVM controls on exactly the same 512-subword-trimmed text.
+Mean Macro-F1 is 0.7956 / 0.7985 / 0.8036. C's mean gains over A/B have
+group-bootstrap intervals including zero; original primary results remain
+unchanged. See `docs/results/transformer_benchmark_results.md`.
+
+The additional official Webis archive supplies 17,450 complete,
+de-overlapped posts. Frozen LR and SVM both retain the C>A>B ordering,
+with all C-A/C-B intervals above zero. Both archives cover the same
+December 2016-April 2017 period, so this completes an additional official
+holdout evaluation, not newer/unseen-outlet transfer. The latter remains
+pending suitable labeled data. See `docs/results/official_holdout_results.md`.
+No new body-mechanism study was performed.

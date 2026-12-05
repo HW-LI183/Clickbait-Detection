@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "primary/models: confusion matrices and Macro-F1 reconciled",
+    "holdout/models: confusion matrices and Macro-F1 reconciled",
+    "validation/models: confusion matrices and Macro-F1 reconciled",
+    "neural/linear: confusion matrices and Macro-F1 reconciled",
+    "neural/transformer: confusion matrices and Macro-F1 reconciled",
+    "Nested feature means and sample SD independently recomputed",
+    "Seed aggregates, error transitions, and review denominators reconciled",
+    "Primary freeze/input hashes and five later producer/protocol fingerprints verified"
+  ],
+  "new_test_scoring": false,
+  "new_training": false
+}
